@@ -1,0 +1,1560 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Mapa dos 160 lotes do Loteamento Santa Fé (Mãe do Rio, PA): imagens de satélite 2011–2026, relevo 3D, caminhos da água e laudo preliminar de terreno.">
+<meta property="og:title" content="Loteamento Santa Fé — análise de terreno">
+<meta property="og:description" content="Mapa dos lotes, satélite, relevo 3D e laudo de erosão e drenagem. Mãe do Rio, PA.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta name="theme-color" content="#1a201d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23b8502a'/%3E%3Cpath d='M5 24 L12 13 L17 19 L21 14 L27 24 Z' fill='%23fff'/%3E%3C/svg%3E">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}*,*::before,*::after{box-sizing:border-box}body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Loteamento Santa Fé</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+
+
+.leaflet-pane,
+.leaflet-tile,
+.leaflet-marker-icon,
+.leaflet-marker-shadow,
+.leaflet-tile-container,
+.leaflet-pane > svg,
+.leaflet-pane > canvas,
+.leaflet-zoom-box,
+.leaflet-image-layer,
+.leaflet-layer {
+	position: absolute;
+	left: 0;
+	top: 0;
+	}
+.leaflet-container {
+	overflow: hidden;
+	}
+.leaflet-tile,
+.leaflet-marker-icon,
+.leaflet-marker-shadow {
+	-webkit-user-select: none;
+	   -moz-user-select: none;
+	        user-select: none;
+	  -webkit-user-drag: none;
+	}
+
+.leaflet-tile::selection {
+	background: transparent;
+}
+
+.leaflet-safari .leaflet-tile {
+	image-rendering: -webkit-optimize-contrast;
+	}
+
+.leaflet-safari .leaflet-tile-container {
+	width: 1600px;
+	height: 1600px;
+	-webkit-transform-origin: 0 0;
+	}
+.leaflet-marker-icon,
+.leaflet-marker-shadow {
+	display: block;
+	}
+
+
+.leaflet-container .leaflet-overlay-pane svg {
+	max-width: none !important;
+	max-height: none !important;
+	}
+.leaflet-container .leaflet-marker-pane img,
+.leaflet-container .leaflet-shadow-pane img,
+.leaflet-container .leaflet-tile-pane img,
+.leaflet-container img.leaflet-image-layer,
+.leaflet-container .leaflet-tile {
+	max-width: none !important;
+	max-height: none !important;
+	width: auto;
+	padding: 0;
+	}
+
+.leaflet-container img.leaflet-tile {
+	
+	mix-blend-mode: plus-lighter;
+}
+
+.leaflet-container.leaflet-touch-zoom {
+	-ms-touch-action: pan-x pan-y;
+	touch-action: pan-x pan-y;
+	}
+.leaflet-container.leaflet-touch-drag {
+	-ms-touch-action: pinch-zoom;
+	
+	touch-action: none;
+	touch-action: pinch-zoom;
+}
+.leaflet-container.leaflet-touch-drag.leaflet-touch-zoom {
+	-ms-touch-action: none;
+	touch-action: none;
+}
+.leaflet-container {
+	-webkit-tap-highlight-color: transparent;
+}
+.leaflet-container a {
+	-webkit-tap-highlight-color: rgba(51, 181, 229, 0.4);
+}
+.leaflet-tile {
+	filter: inherit;
+	visibility: hidden;
+	}
+.leaflet-tile-loaded {
+	visibility: inherit;
+	}
+.leaflet-zoom-box {
+	width: 0;
+	height: 0;
+	-moz-box-sizing: border-box;
+	     box-sizing: border-box;
+	z-index: 800;
+	}
+
+.leaflet-overlay-pane svg {
+	-moz-user-select: none;
+	}
+
+.leaflet-pane         { z-index: 400; }
+
+.leaflet-tile-pane    { z-index: 200; }
+.leaflet-overlay-pane { z-index: 400; }
+.leaflet-shadow-pane  { z-index: 500; }
+.leaflet-marker-pane  { z-index: 600; }
+.leaflet-tooltip-pane   { z-index: 650; }
+.leaflet-popup-pane   { z-index: 700; }
+
+.leaflet-map-pane canvas { z-index: 100; }
+.leaflet-map-pane svg    { z-index: 200; }
+
+.leaflet-vml-shape {
+	width: 1px;
+	height: 1px;
+	}
+.lvml {
+	behavior: url(#default#VML);
+	display: inline-block;
+	position: absolute;
+	}
+
+
+
+
+.leaflet-control {
+	position: relative;
+	z-index: 800;
+	pointer-events: visiblePainted; 
+	pointer-events: auto;
+	}
+.leaflet-top,
+.leaflet-bottom {
+	position: absolute;
+	z-index: 1000;
+	pointer-events: none;
+	}
+.leaflet-top {
+	top: 0;
+	}
+.leaflet-right {
+	right: 0;
+	}
+.leaflet-bottom {
+	bottom: 0;
+	}
+.leaflet-left {
+	left: 0;
+	}
+.leaflet-control {
+	float: left;
+	clear: both;
+	}
+.leaflet-right .leaflet-control {
+	float: right;
+	}
+.leaflet-top .leaflet-control {
+	margin-top: 10px;
+	}
+.leaflet-bottom .leaflet-control {
+	margin-bottom: 10px;
+	}
+.leaflet-left .leaflet-control {
+	margin-left: 10px;
+	}
+.leaflet-right .leaflet-control {
+	margin-right: 10px;
+	}
+
+
+
+
+.leaflet-fade-anim .leaflet-popup {
+	opacity: 0;
+	-webkit-transition: opacity 0.2s linear;
+	   -moz-transition: opacity 0.2s linear;
+	        transition: opacity 0.2s linear;
+	}
+.leaflet-fade-anim .leaflet-map-pane .leaflet-popup {
+	opacity: 1;
+	}
+.leaflet-zoom-animated {
+	-webkit-transform-origin: 0 0;
+	    -ms-transform-origin: 0 0;
+	        transform-origin: 0 0;
+	}
+svg.leaflet-zoom-animated {
+	will-change: transform;
+}
+
+.leaflet-zoom-anim .leaflet-zoom-animated {
+	-webkit-transition: -webkit-transform 0.25s cubic-bezier(0,0,0.25,1);
+	   -moz-transition:    -moz-transform 0.25s cubic-bezier(0,0,0.25,1);
+	        transition:         transform 0.25s cubic-bezier(0,0,0.25,1);
+	}
+.leaflet-zoom-anim .leaflet-tile,
+.leaflet-pan-anim .leaflet-tile {
+	-webkit-transition: none;
+	   -moz-transition: none;
+	        transition: none;
+	}
+
+.leaflet-zoom-anim .leaflet-zoom-hide {
+	visibility: hidden;
+	}
+
+
+
+
+.leaflet-interactive {
+	cursor: pointer;
+	}
+.leaflet-grab {
+	cursor: -webkit-grab;
+	cursor:    -moz-grab;
+	cursor:         grab;
+	}
+.leaflet-crosshair,
+.leaflet-crosshair .leaflet-interactive {
+	cursor: crosshair;
+	}
+.leaflet-popup-pane,
+.leaflet-control {
+	cursor: auto;
+	}
+.leaflet-dragging .leaflet-grab,
+.leaflet-dragging .leaflet-grab .leaflet-interactive,
+.leaflet-dragging .leaflet-marker-draggable {
+	cursor: move;
+	cursor: -webkit-grabbing;
+	cursor:    -moz-grabbing;
+	cursor:         grabbing;
+	}
+
+
+.leaflet-marker-icon,
+.leaflet-marker-shadow,
+.leaflet-image-layer,
+.leaflet-pane > svg path,
+.leaflet-tile-container {
+	pointer-events: none;
+	}
+
+.leaflet-marker-icon.leaflet-interactive,
+.leaflet-image-layer.leaflet-interactive,
+.leaflet-pane > svg path.leaflet-interactive,
+svg.leaflet-image-layer.leaflet-interactive path {
+	pointer-events: visiblePainted; 
+	pointer-events: auto;
+	}
+
+
+
+.leaflet-container {
+	background: #ddd;
+	outline-offset: 1px;
+	}
+.leaflet-container a {
+	color: #0078A8;
+	}
+.leaflet-zoom-box {
+	border: 2px dotted #38f;
+	background: rgba(255,255,255,0.5);
+	}
+
+
+
+.leaflet-container {
+	font-family: "Helvetica Neue", Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-size: 0.75rem;
+	line-height: 1.5;
+	}
+
+
+
+
+.leaflet-bar {
+	box-shadow: 0 1px 5px rgba(0,0,0,0.65);
+	border-radius: 4px;
+	}
+.leaflet-bar a {
+	background-color: #fff;
+	border-bottom: 1px solid #ccc;
+	width: 26px;
+	height: 26px;
+	line-height: 26px;
+	display: block;
+	text-align: center;
+	text-decoration: none;
+	color: black;
+	}
+.leaflet-bar a,
+.leaflet-control-layers-toggle {
+	background-position: 50% 50%;
+	background-repeat: no-repeat;
+	display: block;
+	}
+.leaflet-bar a:hover,
+.leaflet-bar a:focus {
+	background-color: #f4f4f4;
+	}
+.leaflet-bar a:first-child {
+	border-top-left-radius: 4px;
+	border-top-right-radius: 4px;
+	}
+.leaflet-bar a:last-child {
+	border-bottom-left-radius: 4px;
+	border-bottom-right-radius: 4px;
+	border-bottom: none;
+	}
+.leaflet-bar a.leaflet-disabled {
+	cursor: default;
+	background-color: #f4f4f4;
+	color: #bbb;
+	}
+
+.leaflet-touch .leaflet-bar a {
+	width: 30px;
+	height: 30px;
+	line-height: 30px;
+	}
+.leaflet-touch .leaflet-bar a:first-child {
+	border-top-left-radius: 2px;
+	border-top-right-radius: 2px;
+	}
+.leaflet-touch .leaflet-bar a:last-child {
+	border-bottom-left-radius: 2px;
+	border-bottom-right-radius: 2px;
+	}
+
+
+
+.leaflet-control-zoom-in,
+.leaflet-control-zoom-out {
+	font: bold 18px 'Lucida Console', Monaco, monospace;
+	text-indent: 1px;
+	}
+
+.leaflet-touch .leaflet-control-zoom-in, .leaflet-touch .leaflet-control-zoom-out  {
+	font-size: 22px;
+	}
+
+
+
+
+.leaflet-control-layers {
+	box-shadow: 0 1px 5px rgba(0,0,0,0.4);
+	background: #fff;
+	border-radius: 5px;
+	}
+.leaflet-control-layers-toggle {
+	background-image: url(images/layers.png);
+	width: 36px;
+	height: 36px;
+	}
+.leaflet-retina .leaflet-control-layers-toggle {
+	background-image: url(images/layers-2x.png);
+	background-size: 26px 26px;
+	}
+.leaflet-touch .leaflet-control-layers-toggle {
+	width: 44px;
+	height: 44px;
+	}
+.leaflet-control-layers .leaflet-control-layers-list,
+.leaflet-control-layers-expanded .leaflet-control-layers-toggle {
+	display: none;
+	}
+.leaflet-control-layers-expanded .leaflet-control-layers-list {
+	display: block;
+	position: relative;
+	}
+.leaflet-control-layers-expanded {
+	padding: 6px 10px 6px 6px;
+	color: #333;
+	background: #fff;
+	}
+.leaflet-control-layers-scrollbar {
+	overflow-y: scroll;
+	overflow-x: hidden;
+	padding-right: 5px;
+	}
+.leaflet-control-layers-selector {
+	margin-top: 2px;
+	position: relative;
+	top: 1px;
+	}
+.leaflet-control-layers label {
+	display: block;
+	font-size: 13px;
+	font-size: 1.08333em;
+	}
+.leaflet-control-layers-separator {
+	height: 0;
+	border-top: 1px solid #ddd;
+	margin: 5px -10px 5px -6px;
+	}
+
+
+.leaflet-default-icon-path { 
+	background-image: url(images/marker-icon.png);
+	}
+
+
+
+
+.leaflet-container .leaflet-control-attribution {
+	background: #fff;
+	background: rgba(255, 255, 255, 0.8);
+	margin: 0;
+	}
+.leaflet-control-attribution,
+.leaflet-control-scale-line {
+	padding: 0 5px;
+	color: #333;
+	line-height: 1.4;
+	}
+.leaflet-control-attribution a {
+	text-decoration: none;
+	}
+.leaflet-control-attribution a:hover,
+.leaflet-control-attribution a:focus {
+	text-decoration: underline;
+	}
+.leaflet-attribution-flag {
+	display: inline !important;
+	vertical-align: baseline !important;
+	width: 1em;
+	height: 0.6669em;
+	}
+.leaflet-left .leaflet-control-scale {
+	margin-left: 5px;
+	}
+.leaflet-bottom .leaflet-control-scale {
+	margin-bottom: 5px;
+	}
+.leaflet-control-scale-line {
+	border: 2px solid #777;
+	border-top: none;
+	line-height: 1.1;
+	padding: 2px 5px 1px;
+	white-space: nowrap;
+	-moz-box-sizing: border-box;
+	     box-sizing: border-box;
+	background: rgba(255, 255, 255, 0.8);
+	text-shadow: 1px 1px #fff;
+	}
+.leaflet-control-scale-line:not(:first-child) {
+	border-top: 2px solid #777;
+	border-bottom: none;
+	margin-top: -2px;
+	}
+.leaflet-control-scale-line:not(:first-child):not(:last-child) {
+	border-bottom: 2px solid #777;
+	}
+
+.leaflet-touch .leaflet-control-attribution,
+.leaflet-touch .leaflet-control-layers,
+.leaflet-touch .leaflet-bar {
+	box-shadow: none;
+	}
+.leaflet-touch .leaflet-control-layers,
+.leaflet-touch .leaflet-bar {
+	border: 2px solid rgba(0,0,0,0.2);
+	background-clip: padding-box;
+	}
+
+
+
+
+.leaflet-popup {
+	position: absolute;
+	text-align: center;
+	margin-bottom: 20px;
+	}
+.leaflet-popup-content-wrapper {
+	padding: 1px;
+	text-align: left;
+	border-radius: 12px;
+	}
+.leaflet-popup-content {
+	margin: 13px 24px 13px 20px;
+	line-height: 1.3;
+	font-size: 13px;
+	font-size: 1.08333em;
+	min-height: 1px;
+	}
+.leaflet-popup-content p {
+	margin: 17px 0;
+	margin: 1.3em 0;
+	}
+.leaflet-popup-tip-container {
+	width: 40px;
+	height: 20px;
+	position: absolute;
+	left: 50%;
+	margin-top: -1px;
+	margin-left: -20px;
+	overflow: hidden;
+	pointer-events: none;
+	}
+.leaflet-popup-tip {
+	width: 17px;
+	height: 17px;
+	padding: 1px;
+
+	margin: -10px auto 0;
+	pointer-events: auto;
+
+	-webkit-transform: rotate(45deg);
+	   -moz-transform: rotate(45deg);
+	    -ms-transform: rotate(45deg);
+	        transform: rotate(45deg);
+	}
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+	background: white;
+	color: #333;
+	box-shadow: 0 3px 14px rgba(0,0,0,0.4);
+	}
+.leaflet-container a.leaflet-popup-close-button {
+	position: absolute;
+	top: 0;
+	right: 0;
+	border: none;
+	text-align: center;
+	width: 24px;
+	height: 24px;
+	font: 16px/24px Tahoma, Verdana, sans-serif;
+	color: #757575;
+	text-decoration: none;
+	background: transparent;
+	}
+.leaflet-container a.leaflet-popup-close-button:hover,
+.leaflet-container a.leaflet-popup-close-button:focus {
+	color: #585858;
+	}
+.leaflet-popup-scrolled {
+	overflow: auto;
+	}
+
+.leaflet-oldie .leaflet-popup-content-wrapper {
+	-ms-zoom: 1;
+	}
+.leaflet-oldie .leaflet-popup-tip {
+	width: 24px;
+	margin: 0 auto;
+
+	-ms-filter: "progid:DXImageTransform.Microsoft.Matrix(M11=0.70710678, M12=0.70710678, M21=-0.70710678, M22=0.70710678)";
+	filter: progid:DXImageTransform.Microsoft.Matrix(M11=0.70710678, M12=0.70710678, M21=-0.70710678, M22=0.70710678);
+	}
+
+.leaflet-oldie .leaflet-control-zoom,
+.leaflet-oldie .leaflet-control-layers,
+.leaflet-oldie .leaflet-popup-content-wrapper,
+.leaflet-oldie .leaflet-popup-tip {
+	border: 1px solid #999;
+	}
+
+
+
+
+.leaflet-div-icon {
+	background: #fff;
+	border: 1px solid #666;
+	}
+
+
+
+
+.leaflet-tooltip {
+	position: absolute;
+	padding: 6px;
+	background-color: #fff;
+	border: 1px solid #fff;
+	border-radius: 3px;
+	color: #222;
+	white-space: nowrap;
+	-webkit-user-select: none;
+	-moz-user-select: none;
+	-ms-user-select: none;
+	user-select: none;
+	pointer-events: none;
+	box-shadow: 0 1px 3px rgba(0,0,0,0.4);
+	}
+.leaflet-tooltip.leaflet-interactive {
+	cursor: pointer;
+	pointer-events: auto;
+	}
+.leaflet-tooltip-top:before,
+.leaflet-tooltip-bottom:before,
+.leaflet-tooltip-left:before,
+.leaflet-tooltip-right:before {
+	position: absolute;
+	pointer-events: none;
+	border: 6px solid transparent;
+	background: transparent;
+	content: "";
+	}
+
+
+
+.leaflet-tooltip-bottom {
+	margin-top: 6px;
+}
+.leaflet-tooltip-top {
+	margin-top: -6px;
+}
+.leaflet-tooltip-bottom:before,
+.leaflet-tooltip-top:before {
+	left: 50%;
+	margin-left: -6px;
+	}
+.leaflet-tooltip-top:before {
+	bottom: 0;
+	margin-bottom: -12px;
+	border-top-color: #fff;
+	}
+.leaflet-tooltip-bottom:before {
+	top: 0;
+	margin-top: -12px;
+	margin-left: -6px;
+	border-bottom-color: #fff;
+	}
+.leaflet-tooltip-left {
+	margin-left: -6px;
+}
+.leaflet-tooltip-right {
+	margin-left: 6px;
+}
+.leaflet-tooltip-left:before,
+.leaflet-tooltip-right:before {
+	top: 50%;
+	margin-top: -6px;
+	}
+.leaflet-tooltip-left:before {
+	right: 0;
+	margin-right: -12px;
+	border-left-color: #fff;
+	}
+.leaflet-tooltip-right:before {
+	left: 0;
+	margin-left: -12px;
+	border-right-color: #fff;
+	}
+
+
+
+@media print {
+	
+	.leaflet-control {
+		-webkit-print-color-adjust: exact;
+		print-color-adjust: exact;
+		}
+	}
+
+</style>
+<style>
+/* Layout: prancha de campo — barra superior fixa, abas; Mapa e 3D ocupam a tela com painel lateral; Laudo é leitura longa. */
+:root{
+  --bg:#f3f4f1; --panel:#ffffff; --panel-2:#eceee9; --ink:#1c2420; --ink-2:#3d4943; --muted:#6c7871; --line:#d5d9d3;
+  --accent:#b8502a; --accent-ink:#ffffff; --green:#2d6a4f;
+  --st-disp:#2f9a5a; --st-res:#d99a17; --st-vend:#5876b0;
+  --r-low:#3c9a5c; --r-mod:#dca11f; --r-high:#cf4a2f;
+  --chart-1:#b8502a; --chart-2:#2d6a4f; --grid:#e3e6e0;
+  --font-d:"Archivo","Arial Narrow",system-ui,sans-serif; --font-b:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif; --font-m:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+  --shadow:0 1px 2px rgba(20,30,25,.08),0 4px 16px rgba(20,30,25,.08);
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121614; --panel:#1a201d; --panel-2:#222a26; --ink:#e8ece9; --ink-2:#c3ccc6; --muted:#8d9a93; --line:#323b36;
+  --accent:#e0794d; --accent-ink:#1a120e; --green:#62b08a;
+  --st-disp:#4cc07b; --st-res:#f0b73a; --st-vend:#7c9ad6; --r-low:#57b878; --r-mod:#efb93d; --r-high:#ec6a4c;
+  --chart-1:#e0794d; --chart-2:#62b08a; --grid:#2a322e; --shadow:0 1px 2px rgba(0,0,0,.4),0 6px 20px rgba(0,0,0,.35); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#121614; --panel:#1a201d; --panel-2:#222a26; --ink:#e8ece9; --ink-2:#c3ccc6; --muted:#8d9a93; --line:#323b36;
+  --accent:#e0794d; --accent-ink:#1a120e; --green:#62b08a;
+  --st-disp:#4cc07b; --st-res:#f0b73a; --st-vend:#7c9ad6; --r-low:#57b878; --r-mod:#efb93d; --r-high:#ec6a4c;
+  --chart-1:#e0794d; --chart-2:#62b08a; --grid:#2a322e; --shadow:0 1px 2px rgba(0,0,0,.4),0 6px 20px rgba(0,0,0,.35); color-scheme:dark}
+html,body{height:100%}
+body{background:var(--bg);color:var(--ink);font-family:var(--font-b);font-size:14px;line-height:1.5}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:2000;background:var(--panel)}
+a{color:var(--accent)}
+button,select,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.app{display:flex;flex-direction:column;height:100%}
+.top{position:relative;flex:none;z-index:1500;background:var(--panel);border-bottom:1px solid var(--line);
+  padding-block:10px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
+  display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px}
+.brand{display:flex;flex-direction:column;min-width:0}
+.brand h1{font-family:var(--font-d);font-weight:800;font-size:20px;letter-spacing:.01em;margin:0;line-height:1.1;text-transform:uppercase}
+.brand span{font-size:12px;color:var(--muted)}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;padding:3px 10px;border-radius:999px;background:var(--panel-2);font-variant-numeric:tabular-nums;white-space:nowrap}
+.dot{width:10px;height:10px;border-radius:50%;flex:none;display:inline-block}
+.tabs{display:flex;gap:2px;margin-left:auto;background:var(--panel-2);padding:3px;border-radius:8px}
+.tabs a{text-decoration:none;color:var(--ink-2);padding:6px 14px;border-radius:6px;font-weight:600;font-size:13px}
+.tabs a[aria-current="page"]{background:var(--panel);color:var(--ink);box-shadow:var(--shadow)}
+.view{flex:1;min-height:0;overflow-y:auto}
+/* MAPA */
+.mapwrap{display:grid;grid-template-columns:minmax(0,1fr) 360px;height:100%;min-height:480px}
+#map,#three{width:100%;height:100%;background:#2a302c}
+.side{background:var(--panel);border-left:1px solid var(--line);overflow-y:auto;padding:14px 16px 24px;display:flex;flex-direction:column;gap:16px;min-width:0}
+.side h3{font-family:var(--font-d);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin:0 0 8px;font-weight:700}
+.opt{display:flex;align-items:center;gap:8px;padding:4px 0;cursor:pointer;font-size:13.5px}
+.opt small{color:var(--muted);margin-left:auto;font-family:var(--font-m);font-size:11px}
+.opt input{accent-color:var(--accent);margin:0}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+select,.btn{background:var(--panel-2);border:1px solid var(--line);border-radius:6px;padding:5px 8px;font-size:13px}
+.btn{cursor:pointer;font-weight:600}
+.btn.primary{background:var(--accent);color:var(--accent-ink);border-color:transparent}
+input[type=range]{width:100%;accent-color:var(--accent)}
+.legend{display:flex;flex-direction:column;gap:4px;font-size:12.5px}
+.legend .it{display:flex;align-items:center;gap:8px}
+.sw{width:18px;height:12px;border-radius:2px;flex:none}
+.card{background:var(--panel-2);border-radius:10px;padding:12px 14px}
+.lot-h{display:flex;align-items:baseline;gap:10px;margin-bottom:6px}
+.lot-h b{font-family:var(--font-d);font-size:22px;font-weight:800}
+.pill{display:inline-flex;align-items:center;gap:5px;font-size:11.5px;font-weight:600;padding:2px 8px;border-radius:999px;border:1px solid currentColor}
+dl.kv{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;margin:8px 0 0;font-size:12.5px}
+dl.kv dt{color:var(--muted)} dl.kv dd{margin:0;font-variant-numeric:tabular-nums;text-align:right;font-family:var(--font-m);font-size:12px}
+.factors{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin-top:8px}
+.factor{font-size:10.5px;text-align:center;padding:4px 2px;border-radius:5px;background:var(--panel);line-height:1.25}
+.factor i{display:block;height:4px;border-radius:2px;margin-bottom:3px}
+.recs{margin:8px 0 0;padding-left:18px;font-size:12.5px;color:var(--ink-2)} .recs li{margin:2px 0}
+.coords{font-family:var(--font-m);font-size:11.5px;color:var(--muted)}
+.s2date{font-family:var(--font-m);font-size:13px;font-weight:500}
+.hint{font-size:12px;color:var(--muted);margin:4px 0 0}
+details summary{cursor:pointer;font-weight:600;font-size:13px}
+.leaflet-container{font-family:var(--font-b)}
+.lot-label{color:#fff;font:600 10px/1 var(--font-m);text-shadow:0 0 3px #000,0 0 2px #000;text-align:center;white-space:nowrap;pointer-events:none}
+.q-label{color:#fff;font:800 13px/1 var(--font-d);letter-spacing:.06em;text-shadow:0 0 4px #000,0 0 2px #000;white-space:nowrap;pointer-events:none;text-transform:uppercase}
+.mapinfo{position:absolute;left:10px;bottom:10px;z-index:800;background:rgba(15,20,18,.78);color:#e9eee9;font:11px/1.35 var(--font-m);padding:5px 8px;border-radius:6px;pointer-events:none}
+.mapnote{position:absolute;right:10px;top:10px;z-index:800;background:rgba(15,20,18,.78);color:#e9eee9;font:12px/1.35 var(--font-b);padding:6px 10px;border-radius:6px;max-width:280px}
+.rel{position:relative}
+/* 3D */
+.hud{position:absolute;left:10px;top:10px;z-index:5;background:rgba(15,20,18,.78);color:#e9eee9;font-size:12px;padding:6px 10px;border-radius:6px;max-width:330px}
+/* LAUDO */
+.doc{padding-block:28px 60px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.doc-in{max-width:980px;margin:0 auto}
+.doc h2{font-family:var(--font-d);font-weight:800;font-size:30px;line-height:1.1;margin:0 0 6px;text-wrap:balance}
+.doc h3{font-family:var(--font-d);font-weight:700;font-size:20px;margin:40px 0 10px;text-wrap:balance;display:flex;gap:10px;align-items:baseline}
+.doc h3 .n{font-family:var(--font-m);font-size:13px;color:var(--accent);font-weight:500}
+.doc p,.doc li{max-width:72ch;color:var(--ink-2)}
+.doc .lead{font-size:16px;color:var(--ink)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:22px 0}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.kpi b{display:block;font-family:var(--font-d);font-size:26px;font-weight:800;font-variant-numeric:tabular-nums;line-height:1.1}
+.kpi span{font-size:12px;color:var(--muted)}
+.verdicts{display:grid;grid-template-columns:repeat(auto-fit,minmax(168px,1fr));gap:10px;margin:14px 0}
+.verdict{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--c);border-radius:8px;padding:10px 12px}
+.verdict h4{margin:0;font-size:14px} .verdict .lvl{font-family:var(--font-d);font-weight:800;color:var(--c);font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.verdict p{margin:4px 0 0;font-size:13px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin:14px 0}
+figure{margin:0} figure img{width:100%;border-radius:8px;display:block;aspect-ratio:1/1;object-fit:cover}
+figcaption{font-size:12px;color:var(--muted);margin-top:4px}
+.chart{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:12px 0;position:relative}
+.chart h4{margin:0 0 2px;font-size:14px} .chart .sub{font-size:12px;color:var(--muted);margin:0 0 8px}
+.chart svg{width:100%;height:auto;display:block;overflow:visible}
+.chart text{fill:var(--muted);font-family:var(--font-m);font-size:10px}
+.tip{position:fixed;z-index:3000;pointer-events:none;background:var(--ink);color:var(--bg);font:12px/1.35 var(--font-b);padding:6px 9px;border-radius:6px;box-shadow:var(--shadow);max-width:240px}
+.tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--panel)}
+table{border-collapse:collapse;width:100%;font-size:12.5px;font-variant-numeric:tabular-nums}
+th,td{padding:6px 10px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+th{font-weight:600;color:var(--muted);font-size:11.5px;letter-spacing:.03em;position:sticky;top:0;background:var(--panel);cursor:pointer;user-select:none}
+td.num,th.num{text-align:right;font-family:var(--font-m);font-size:12px}
+tbody tr{cursor:pointer} tbody tr:hover{background:var(--panel-2)}
+.note{background:var(--panel-2);border-radius:8px;padding:10px 14px;font-size:13px;color:var(--ink-2);margin:12px 0}
+.src li{font-size:13px}
+.filters{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0}
+.guide{display:grid;grid-template-columns:200px minmax(0,1fr);gap:32px;max-width:1080px}
+.toc{position:sticky;top:12px;align-self:start;display:flex;flex-direction:column;gap:2px;font-size:13px}
+.toc b{font-family:var(--font-d);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.toc a{color:var(--ink-2);text-decoration:none;padding:4px 8px;border-radius:6px}.toc a:hover{background:var(--panel-2);color:var(--ink)}
+.gbody{min-width:0}
+.gitem{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin:16px 0;scroll-margin-top:12px}
+.gitem h3{margin:0 0 8px;font-size:19px}
+.gfig{margin:6px 0 12px;background:var(--panel-2);border-radius:10px;padding:10px}
+.gfig svg{width:100%;height:auto;display:block}
+.gt{fill:var(--muted);font:11px var(--font-m)}
+.gdl{display:grid;grid-template-columns:minmax(120px,190px) 1fr;gap:8px 16px;margin:8px 0}
+.gdl dt{font-weight:600;color:var(--ink)}.gdl dd{margin:0;color:var(--ink-2)}
+.gtab td{white-space:normal;vertical-align:top}
+.sw-in{display:inline-block;width:14px;height:10px;border-radius:2px;vertical-align:baseline;margin:0 2px}
+.legend.grow{flex-direction:row;flex-wrap:wrap;gap:6px 16px;margin:8px 0}
+@media (max-width:860px){.guide{grid-template-columns:1fr}.toc{position:static;flex-direction:row;flex-wrap:wrap}.gdl{grid-template-columns:1fr}.gdl dd{margin-bottom:6px}}
+@media (max-width:860px){
+  .mapwrap{grid-template-columns:1fr;grid-template-rows:62vh auto;height:auto}
+  .side{border-left:0;border-top:1px solid var(--line);overflow:visible}
+  .tabs{margin-left:0;width:100%;justify-content:space-between} .tabs a{flex:1;text-align:center;padding:6px 4px}
+  .doc h2{font-size:24px}
+}
+@media (hover:none){.mapinfo{display:none}}
+@media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important}}
+</style>
+
+</head>
+<body>
+<div class="app">
+<header class="top">
+  <div class="brand"><h1>Loteamento Santa Fé</h1><span>Mãe do Rio · PA — análise de terreno e geotecnia · 28/11/2026</span></div>
+  <div class="chips" aria-label="Situação de vendas">
+    <span class="chip"><span class="dot" style="background:var(--st-disp)"></span><b id="c-disp">36</b> disponíveis</span>
+    <span class="chip"><span class="dot" style="background:var(--st-res)"></span><b id="c-res">6</b> reservados</span>
+    <span class="chip"><span class="dot" style="background:var(--st-vend)"></span><b id="c-vend">118</b> vendidos</span>
+  </div>
+  <nav class="tabs" aria-label="Seções">
+    <a href="#mapa" data-v="mapa">Mapa</a><a href="#modelo-3d" data-v="modelo-3d">3D</a><a href="#laudo" data-v="laudo">Laudo</a><a href="#guia" data-v="guia">Guia</a><a href="#lotes" data-v="lotes">Lotes</a>
+  </nav>
+</header>
+
+<!-- ============ MAPA ============ -->
+<section class="view" id="v-mapa">
+  <div class="mapwrap">
+    <div class="rel"><div id="map" role="application" aria-label="Mapa do loteamento"></div>
+      <div class="mapinfo" id="mapinfo">passe o cursor sobre o mapa</div>
+      <div class="mapnote" id="mapnote" hidden></div></div>
+    <aside class="side" aria-label="Controles do mapa">
+      <div>
+        <h3>Imagem de fundo</h3>
+        <label class="opt"><input type="radio" name="base" value="esri" checked id="b-esri">Satélite alta resolução <small>01/09/2024 · 0,5 m</small></label>
+        <label class="opt"><input type="radio" name="base" value="s2" id="b-s2">Sentinel-2 (mais recente) <small>10 m</small></label>
+        <label class="opt"><input type="radio" name="base" value="wb2020" id="b-wb2020">Histórico GeoEye <small>10/09/2020</small></label>
+        <label class="opt"><input type="radio" name="base" value="wb2017" id="b-wb2017">Histórico GeoEye <small>17/11/2017</small></label>
+        <label class="opt"><input type="radio" name="base" value="wb2011" id="b-wb2011">Histórico QuickBird <small>14/08/2011</small></label>
+        <label class="opt"><input type="radio" name="base" value="relevo" id="b-relevo">Relevo sombreado (MDT) <small>cotas 31–53 m</small></label>
+        <div id="s2box" hidden style="margin-top:8px">
+          <div class="row" style="justify-content:space-between"><span class="s2date" id="s2lbl"></span><button class="btn" id="s2play" type="button">▶ Animar</button></div>
+          <input type="range" id="s2slider" min="0" max="0" value="0" aria-label="Data da imagem Sentinel-2">
+          <p class="hint" id="s2hint"></p>
+        </div>
+      </div>
+      <div>
+        <h3>Camadas de análise</h3>
+        <label class="opt"><input type="checkbox" id="l-lotes" checked>Lotes, quadras e ruas</label>
+        <div class="row" style="padding:2px 0 6px 22px"><label for="colorby" style="font-size:12.5px;color:var(--muted)">Colorir por</label>
+          <select id="colorby"><option value="status">Situação de venda</option><option value="risco">Classe de atenção geotécnica</option><option value="decl">Declividade máxima</option><option value="cota">Cota média</option><option value="erosao">Erosão (solo exposto)</option></select></div>
+        <label class="opt"><input type="checkbox" id="l-curvas" checked>Curvas de nível <small>1 m</small></label>
+        <label class="opt"><input type="checkbox" id="l-dren" checked>Caminhos da água (drenagem)</label>
+        <label class="opt"><input type="radio" name="ov" value="none" checked id="o-none">Sem mapa temático</label>
+        <label class="opt"><input type="radio" name="ov" value="declividade" id="o-decl">Declividade</label>
+        <label class="opt"><input type="radio" name="ov" value="erosao" id="o-eros">Erosão com solo exposto (RUSLE)</label>
+        <label class="opt"><input type="radio" name="ov" value="umidade" id="o-umid">Umidade / acúmulo de água (TWI)</label>
+        <label class="opt"><input type="radio" name="ov" value="sombra" id="o-sombra">Sombreamento do relevo</label>
+        <label style="font-size:12px;color:var(--muted)" for="opac">Opacidade do mapa temático</label>
+        <input type="range" id="opac" min="0" max="100" value="70">
+      </div>
+      <div><h3>Legenda</h3><div class="legend" id="legend"></div><p class="hint"><a href="#guia">Não sabe o que é cada linha ou cor? Veja o Guia →</a></p></div>
+      <div id="lotcard"><h3>Lote selecionado</h3><div class="card"><p class="hint" style="margin:0">Clique em um lote no mapa para ver cota, declividade, risco de erosão, caminho da água e recomendações.</p></div></div>
+      <details id="adjust">
+        <summary>Ajuste fino do traçado</summary>
+        <p class="hint">O desenho foi encaixado na área desmatada visível no Sentinel-2 (erro estimado de 10–15 m). Se você tiver um marco ou ponto de GPS em campo, ajuste aqui. O ajuste fica salvo neste navegador.</p>
+        <label class="hint" for="adx">Deslocar leste/oeste: <b id="vdx">0</b> m</label><input type="range" id="adx" min="-60" max="60" step="1" value="0">
+        <label class="hint" for="ady">Deslocar norte/sul: <b id="vdy">0</b> m</label><input type="range" id="ady" min="-60" max="60" step="1" value="0">
+        <label class="hint" for="arot">Girar: <b id="vrot">0</b>°</label><input type="range" id="arot" min="-20" max="20" step="0.5" value="0">
+        <div class="row" style="margin-top:6px"><label class="opt"><input type="checkbox" id="aflip">Inverter planta (Quadras 1/2 no fundo, ao sul)</label></div>
+        <button class="btn" id="areset" type="button">Restaurar posição original</button>
+      </details>
+    </aside>
+  </div>
+</section>
+
+<!-- ============ 3D ============ -->
+<section class="view" id="v-modelo-3d" hidden>
+  <div class="mapwrap">
+    <div class="rel"><div id="three" aria-label="Modelo 3D do terreno"></div>
+      <div class="hud" id="hud3">Arraste para girar · botão direito para mover · roda para zoom</div></div>
+    <aside class="side" aria-label="Controles 3D">
+      <div><h3>Textura do terreno</h3>
+        <select id="tex3" style="width:100%">
+          <option value="esri">Satélite 01/09/2024 (0,5 m)</option>
+          <option value="s2_2026-11-05">Sentinel-2 05/11/2026 (obra em andamento)</option>
+          <option value="s2_2026-08-04">Sentinel-2 04/08/2026 (antes do desmate)</option>
+          <option value="wb2020">GeoEye 2020</option><option value="wb2017">GeoEye 2017</option><option value="wb2011">QuickBird 2011</option>
+          <option value="relevo">Relevo hipsométrico</option><option value="declividade">Declividade</option><option value="erosao">Erosão (RUSLE, solo exposto)</option><option value="umidade">Umidade (TWI)</option>
+        </select></div>
+      <div><h3>Exagero vertical</h3><input type="range" id="exag" min="1" max="10" step="0.5" value="4"><p class="hint">O terreno tem só ~13 m de desnível na gleba; exagero <b id="vexag">4</b>× para enxergar o relevo.</p></div>
+      <div><h3>Lotes</h3>
+        <label class="opt"><input type="radio" name="lot3" value="fill" checked id="l3-fill">Desenhados sobre o terreno</label>
+        <label class="opt"><input type="radio" name="lot3" value="plato" id="l3-plato">Platôs (lote nivelado na cota média)</label>
+        <label class="opt"><input type="radio" name="lot3" value="off" id="l3-off">Ocultar</label>
+        <div class="row" style="margin-top:4px"><label for="color3" class="hint" style="margin:0">Cor</label><select id="color3"><option value="status">Situação de venda</option><option value="risco">Atenção geotécnica</option></select></div></div>
+      <div><h3>Simulação de chuva</h3>
+        <div class="row"><button class="btn primary" id="rain" type="button">Simular escoamento</button></div>
+        <p class="hint">Gotas caem por toda a área e descem pela maior inclinação do terreno natural. Onde elas se acumulam é onde a enxurrada se concentra e onde o aterro e a drenagem precisam de mais cuidado.</p></div>
+      <div id="lotcard3"><h3>Lote selecionado</h3><div class="card"><p class="hint" style="margin:0">Clique em um lote no modelo 3D.</p></div></div>
+    </aside>
+  </div>
+</section>
+
+<!-- ============ LAUDO ============ -->
+<section class="view" id="v-laudo" hidden><div class="doc"><div class="doc-in" id="laudo"></div></div></section>
+
+<!-- ============ GUIA ============ -->
+<section class="view" id="v-guia" hidden><div class="doc"><div class="doc-in guide">
+  <nav class="toc" aria-label="Tópicos do guia">
+    <b>Neste guia</b>
+    <a href="#guia" data-go="g-abas">As abas do site</a>
+    <a href="#guia" data-go="g-imagens">Imagens de satélite</a>
+    <a href="#guia" data-go="g-curvas">Curvas de nível</a>
+    <a href="#guia" data-go="g-cotas">Cota e altitude</a>
+    <a href="#guia" data-go="g-agua">Caminhos da água</a>
+    <a href="#guia" data-go="g-decl">Declividade</a>
+    <a href="#guia" data-go="g-erosao">Erosão</a>
+    <a href="#guia" data-go="g-umidade">Umidade</a>
+    <a href="#guia" data-go="g-sombra">Relevo sombreado</a>
+    <a href="#guia" data-go="g-lotes">Cores dos lotes</a>
+    <a href="#guia" data-go="g-3d">Modelo 3D</a>
+    <a href="#guia" data-go="g-termos">Palavras do laudo</a>
+  </nav>
+  <div class="gbody">
+  <h2>Como ler os mapas</h2>
+  <p class="lead">Cada desenho do mapa responde uma pergunta sobre o terreno: onde é alto, onde é inclinado, por onde a água corre e onde o solo pode ir embora com a chuva. Este guia explica cada um em linguagem simples.</p>
+
+  <section class="gitem" id="g-abas"><h3>As abas do site</h3>
+   <dl class="gdl"><dt>Mapa</dt><dd>Vista de cima. Você escolhe a imagem de fundo, liga e desliga camadas e clica num lote para ver a ficha dele.</dd>
+   <dt>3D</dt><dd>O mesmo terreno em relevo, que dá para girar. Mostra a gleba como é hoje e como fica com os lotes nivelados, e simula a chuva escorrendo.</dd>
+   <dt>Laudo</dt><dd>As conclusões: riscos, previsão para as próximas chuvas e recomendações.</dd>
+   <dt>Guia</dt><dd>Esta página: o que significa cada linha, cor e palavra técnica.</dd>
+   <dt>Lotes</dt><dd>Tabela com os 160 lotes. Dá para filtrar por situação, quadra e classe de atenção, e ordenar por qualquer coluna.</dd></dl>
+  </section>
+
+  <section class="gitem" id="g-imagens"><h3>Imagens de satélite</h3>
+   <p><b>Satélite alta resolução (01/09/2024).</b> Foto do satélite WorldView-2. Cada ponto da imagem cobre 50 cm do chão, por isso dá para ver casas, árvores e cercas. É a mesma base que aparece no Google Maps e mostra a área <b>antes</b> do desmate.</p>
+   <p><b>Sentinel-2.</b> Satélite europeu que passa sobre a área a cada 2 ou 3 dias. A imagem é mais borrada, porque cada ponto cobre 10 × 10 m (um lote tem só uns 2 pontos), mas é a única fonte aberta que mostra a obra. Use o controle de datas ou o botão <b>Animar</b> para ver a área mudando de pasto para terra exposta. Manchas brancas e fofas são nuvens.</p>
+   <p><b>Históricas (2011, 2017, 2020).</b> Fotos antigas de alta resolução, para ver como o terreno era usado antes.</p>
+  </section>
+
+  <section class="gitem" id="g-curvas"><h3>Curvas de nível</h3>
+   <figure class="gfig">
+    <svg viewBox="0 0 640 245" role="img" aria-label="Morro visto de lado e de cima com curvas de nível">
+     <text x="160" y="16" text-anchor="middle" class="gt">visto de lado</text>
+     <path d="M20 200 C 100 196, 170 122, 212 58 C 222 44, 236 48, 246 80 C 258 120, 268 172, 286 200 Z" fill="var(--chart-2)" opacity=".28" stroke="var(--chart-2)" stroke-width="2"/>
+     <g stroke="var(--ink-2)" stroke-dasharray="4 4" stroke-width="1"><line x1="10" x2="296" y1="170" y2="170"/><line x1="10" x2="296" y1="140" y2="140"/><line x1="10" x2="296" y1="110" y2="110"/><line x1="10" x2="296" y1="80" y2="80"/></g>
+     <g class="gt"><text x="300" y="174">41 m</text><text x="300" y="144">42 m</text><text x="300" y="114">43 m</text><text x="300" y="84">44 m</text></g>
+     <text x="70" y="222" class="gt">encosta suave</text><text x="282" y="222" text-anchor="end" class="gt">encosta íngreme</text>
+     <text x="480" y="16" text-anchor="middle" class="gt">visto de cima (mapa)</text>
+     <g fill="none" stroke="var(--accent)" stroke-width="2"><ellipse cx="470" cy="122" rx="150" ry="92"/><ellipse cx="500" cy="122" rx="105" ry="66"/><ellipse cx="525" cy="122" rx="65" ry="44"/><ellipse cx="548" cy="122" rx="28" ry="20"/></g>
+     <g class="gt"><text x="330" y="126">41</text><text x="404" y="126">42</text><text x="468" y="126">43</text><text x="537" y="126">44</text></g>
+     <text x="400" y="238" text-anchor="middle" class="gt">afastadas = suave</text><text x="628" y="238" text-anchor="end" class="gt">juntas = íngreme</text>
+    </svg>
+   </figure>
+   <p>Imagine fatiar o terreno em camadas horizontais, uma a cada metro de altura. Cada fatia, vista de cima, vira uma linha: a <b>curva de nível</b>. Todos os pontos de uma mesma linha estão na mesma altitude.</p>
+   <ul>
+    <li>No mapa as curvas estão de <b>1 em 1 metro</b>. A cada 5 metros a linha é mais grossa (curva mestra), para facilitar a contagem.</li>
+    <li><b>Linhas juntinhas</b> indicam terreno inclinado. <b>Linhas afastadas</b> indicam terreno quase plano.</li>
+    <li>Círculos fechados um dentro do outro marcam um morro (topo no centro) ou um buraco.</li>
+    <li>Quando as curvas formam um <b>"V" ou "U" apontando morro acima</b>, ali existe um vale ou grota, por onde a água se junta.</li>
+    <li>A água sempre corre <b>cruzando as curvas</b>, da maior para a menor altitude, pelo caminho mais curto.</li>
+   </ul>
+   <p class="hint">As curvas mostram o terreno <b>natural, antes da terraplenagem</b>. Onde já houve corte ou aterro, o chão de hoje pode estar até alguns metros diferente.</p>
+  </section>
+
+  <section class="gitem" id="g-cotas"><h3>Cota e altitude</h3>
+   <p><b>Cota</b> é a altura de um ponto em metros acima do nível do mar. Na gleba ela vai de ~39 m na entrada (nordeste) a ~51 m no fundo (sudoeste): uns 12 metros de diferença, como um prédio de 4 andares. A "cota média" de um lote é a altura média do chão dentro dele. O "desnível" é a diferença entre o ponto mais alto e o mais baixo do mesmo lote.</p>
+   <p>No relevo sombreado as cores seguem a altitude: <span class="sw-in" style="background:#1f6f78"></span> verde-azulado nas partes baixas, <span class="sw-in" style="background:#e7d9a0"></span> bege no meio e <span class="sw-in" style="background:#a8714a"></span> marrom nas mais altas.</p>
+  </section>
+
+  <section class="gitem" id="g-agua"><h3>Caminhos da água (linhas azuis)</h3>
+   <figure class="gfig">
+    <svg viewBox="0 0 640 170" role="img" aria-label="Linhas de drenagem se juntando e ficando mais grossas">
+     <g fill="none" stroke="#4fb3ff" stroke-linecap="round">
+      <path d="M40 30 C 120 50, 170 70, 250 95" stroke-width="2"/><path d="M60 150 C 130 130, 190 115, 250 95" stroke-width="2"/>
+      <path d="M250 95 C 330 92, 380 88, 430 85" stroke-width="4"/><path d="M380 20 C 400 45, 415 65, 430 85" stroke-width="2"/>
+      <path d="M430 85 C 500 84, 560 82, 620 80" stroke-width="7"/></g>
+     <g class="gt"><text x="40" y="22">pouca água</text><text x="560" y="70" text-anchor="middle">muita água</text><text x="250" y="120" text-anchor="middle">as linhas se juntam</text></g>
+    </svg>
+   </figure>
+   <p>As linhas azuis mostram <b>por onde a enxurrada passa</b> quando chove forte. Foram calculadas pelo relevo: cada ponto manda a água para o vizinho mais baixo, e o programa soma quanta área despeja em cada ponto.</p>
+   <ul>
+    <li>Quanto <b>mais grossa a linha</b>, maior a área que despeja água ali. Passe o mouse sobre a linha para ver o valor em hectares (1 ha = 10.000 m², mais ou menos 50 lotes).</li>
+    <li>A maioria dessas linhas <b>não é rio</b>: fica seca e só corre água durante e logo depois das chuvas. A exceção é o curso d'água da entrada do bairro.</li>
+    <li>Lote atravessado por uma linha grossa precisa que a rua capte essa água antes, com sarjeta e boca de lobo.</li>
+   </ul>
+  </section>
+
+  <section class="gitem" id="g-decl"><h3>Declividade</h3>
+   <figure class="gfig">
+    <svg viewBox="0 0 640 150" role="img" aria-label="Triângulo mostrando 8 metros de subida em 100 metros, igual a 8 por cento">
+     <path d="M60 120 L 560 120 L 560 80 Z" fill="var(--accent)" opacity=".18" stroke="var(--accent)" stroke-width="2"/>
+     <g class="gt"><text x="310" y="140" text-anchor="middle">anda 100 m na horizontal</text><text x="570" y="104">sobe 8 m</text><text x="300" y="88" text-anchor="middle" style="font-weight:600;fill:var(--ink)">declividade = 8 ÷ 100 = 8%</text></g>
+    </svg>
+   </figure>
+   <p>Declividade diz <b>quanto o terreno sobe ou desce</b>: quantos metros a cada 100 metros andados. 8% quer dizer subir 8 m em 100 m. A camada usa as classes da Embrapa:</p>
+   <div class="tbl-wrap"><table class="gtab"><thead><tr><th>Cor</th><th>Declividade</th><th>Nome</th><th>O que significa para construir</th></tr></thead><tbody>
+    <tr><td><span class="sw-in" style="background:#339959"></span></td><td>0 a 3%</td><td>Plano</td><td>Fácil de nivelar. Atenção para a água não empoçar.</td></tr>
+    <tr><td><span class="sw-in" style="background:#99c74d"></span></td><td>3 a 8%</td><td>Suave ondulado</td><td>Ideal: a água escoa e o nivelamento é pequeno.</td></tr>
+    <tr><td><span class="sw-in" style="background:#facc40"></span></td><td>8 a 13%</td><td>Moderado</td><td>Pede platô com pequeno corte ou aterro.</td></tr>
+    <tr><td><span class="sw-in" style="background:#f28026"></span></td><td>13 a 20%</td><td>Ondulado</td><td>Pede muro de arrimo baixo e cuidado com a erosão.</td></tr>
+    <tr><td><span class="sw-in" style="background:#cc2626"></span></td><td>20 a 45%</td><td>Forte ondulado</td><td>Exige projeto de contenção. Acima de 30% a lei de loteamentos (6.766/79) só permite com exigências técnicas.</td></tr>
+   </tbody></table></div>
+   <p class="hint">Na gleba quase tudo fica abaixo de 14%. As manchas mais fortes que aparecem em volta são bordas de cavas, açudes e vales.</p>
+  </section>
+
+  <section class="gitem" id="g-erosao"><h3>Erosão com solo exposto</h3>
+   <p>Estima <b>quanto solo a chuva arrasta</b> se o chão ficar sem nenhuma cobertura (sem grama nem asfalto), como acontece durante a obra. A conta (método RUSLE) combina a força da chuva da região, o tipo de solo, a inclinação e o comprimento da rampa por onde a água corre.</p>
+   <p>A unidade é <b>toneladas por hectare por ano</b>. Para ter ideia: 150 t/ha·ano é perder <b>cerca de 1 cm de solo por ano</b> em toda a área. Com grama, a perda cai para menos de 5% disso.</p>
+   <div class="legend grow"><div class="it"><span class="sw" style="background:#459e66"></span>&lt; 50: baixa</div><div class="it"><span class="sw" style="background:#bfd159"></span>50–150</div><div class="it"><span class="sw" style="background:#fab838"></span>150–400</div><div class="it"><span class="sw" style="background:#e65926"></span>400–800</div><div class="it"><span class="sw" style="background:#99141f"></span>&gt; 800: muito alta</div></div>
+   <p class="hint">Serve para comparar lugares e mostrar onde proteger primeiro. Não é uma medida exata.</p>
+  </section>
+
+  <section class="gitem" id="g-umidade"><h3>Umidade e acúmulo de água</h3>
+   <p>Mostra onde o terreno <b>tende a ficar molhado</b>: lugares baixos e planos que recebem água de uma área grande. Quanto mais azul escuro, mais a água se junta e demora para sair. Nesses pontos o solo pode ficar encharcado na época de chuva, o lençol fica mais raso e o aterro precisa de dreno embaixo.</p>
+   <div class="legend grow"><div class="it"><span class="sw" style="background:#f6efe0"></span>seco, bem drenado</div><div class="it"><span class="sw" style="background:#9fd3c7"></span>intermediário</div><div class="it"><span class="sw" style="background:#3c8dbc"></span>úmido</div><div class="it"><span class="sw" style="background:#1d3d8f"></span>acúmulo de água</div></div>
+  </section>
+
+  <section class="gitem" id="g-sombra"><h3>Relevo sombreado</h3>
+   <p>É como iluminar uma maquete com uma lanterna vinda do noroeste: as encostas viradas para a luz ficam claras e as do lado oposto ficam escuras. Não mede nada. Serve para o olho enxergar morros, vales e grotas que numa foto comum passam despercebidos.</p>
+  </section>
+
+  <section class="gitem" id="g-lotes"><h3>Cores dos lotes</h3>
+   <p>No mapa, em <b>Colorir por</b>, você escolhe o que a cor do lote mostra:</p>
+   <dl class="gdl">
+    <dt>Situação de venda</dt><dd><span class="sw-in" style="background:var(--st-disp)"></span> disponível · <span class="sw-in" style="background:var(--st-res)"></span> reservado · <span class="sw-in" style="background:var(--st-vend)"></span> vendido, conforme a planta de 28/11/2026.</dd>
+    <dt>Classe de atenção geotécnica</dt><dd>Soma de 4 fatores, cada um de 0 a 2 pontos. Total de 0–2 é <b style="color:var(--r-low)">baixo</b>, 3–4 é <b style="color:var(--r-mod)">moderado</b> e 5–8 é <b style="color:var(--r-high)">alto</b>. "Alto" não quer dizer que o lote é ruim. Quer dizer que ele precisa de mais cuidado e mais custo de preparo.</dd>
+   </dl>
+   <div class="tbl-wrap"><table class="gtab"><thead><tr><th>Fator</th><th>O que mede</th><th>Baixo (0)</th><th>Médio (1)</th><th>Alto (2)</th></tr></thead><tbody>
+    <tr><td><b>Erosão</b></td><td>Solo perdido se ficar exposto</td><td>&lt; 150 t/ha·ano</td><td>150–400</td><td>&gt; 400</td></tr>
+    <tr><td><b>Enxurrada</b></td><td>Área que despeja água no lote</td><td>&lt; 0,2 ha</td><td>0,2–1 ha</td><td>&gt; 1 ha</td></tr>
+    <tr><td><b>Inclinação</b></td><td>Declividade máxima dentro do lote</td><td>&lt; 5%</td><td>5–10%</td><td>&gt; 10%</td></tr>
+    <tr><td><b>Baixada</b></td><td>Se o lote está mais baixo que o entorno (TPI)</td><td>topo ou meia-encosta</td><td>1 a 3 m abaixo</td><td>&gt; 3 m abaixo</td></tr>
+   </tbody></table></div>
+   <p class="hint">O <b>TPI</b> (índice de posição topográfica) compara a altura do lote com a média num raio de ~150 m. Número negativo é baixada, número positivo é parte alta.</p>
+  </section>
+
+  <section class="gitem" id="g-3d"><h3>Modelo 3D</h3>
+   <dl class="gdl">
+    <dt>Exagero vertical</dt><dd>O terreno tem só ~13 m de desnível em quase 300 m de comprimento. Em escala real ele pareceria plano, então a altura é multiplicada (4× por padrão) para as formas aparecerem.</dd>
+    <dt>Platôs</dt><dd>Mostra cada lote já nivelado na sua cota média. Onde o lote fica acima do chão natural, a caixa mostra o <b>aterro</b> (terra a colocar). Onde o chão some por baixo, é <b>corte</b> (terra a tirar).</dd>
+    <dt>Simular escoamento</dt><dd>Solta milhares de gotas sobre o terreno e cada uma desce pela maior inclinação. Os lugares onde as gotas se amontoam ou formam fileiras são os caminhos e pontos de acúmulo da enxurrada.</dd>
+   </dl>
+  </section>
+
+  <section class="gitem" id="g-termos"><h3>Palavras do laudo</h3>
+   <dl class="gdl">
+    <dt>MDT</dt><dd>Modelo digital do terreno: a altitude do chão em cada ponto, como uma grade de números.</dd>
+    <dt>Gleba</dt><dd>A área total do loteamento, somando lotes e ruas.</dd>
+    <dt>Grupo Barreiras</dt><dd>Camadas de areia, argila e cascalho depositadas por rios há 5 a 20 milhões de anos. Viraram uma rocha mole. É firme quando compactada, mas se desmancha com enxurrada.</dd>
+    <dt>Canga / laterita</dt><dd>Crosta dura, avermelhada, rica em ferro, que se forma dentro desse solo. É o "piçarra" usado para cascalhar ruas.</dd>
+    <dt>Latossolo, Argissolo, Plintossolo</dt><dd>Tipos de solo. O Latossolo é profundo e bem drenado (bom). O Argissolo tem mais argila embaixo do que em cima e erode com mais facilidade. O Plintossolo tem manchas vermelhas e fica encharcado em partes baixas.</dd>
+    <dt>Sulco, ravina, voçoroca</dt><dd>Estágios da erosão por enxurrada: sulco tem poucos centímetros, ravina até ~1,5 m e voçoroca é um buraco fundo que chega até o lençol d'água e continua crescendo.</dd>
+    <dt>Anfiteatro / cabeceira de drenagem</dt><dd>Parte baixa em forma de concha onde as águas de chuva se juntam e onde nasce um córrego. Aqui ela fica na entrada do bairro.</dd>
+    <dt>Talvegue</dt><dd>A linha mais funda de um vale, por onde a água corre.</dd>
+    <dt>Corte, aterro, platô</dt><dd>Corte é tirar terra. Aterro é colocar terra. Platô é a superfície plana que resulta disso.</dd>
+    <dt>Recalque</dt><dd>Afundamento lento do chão quando o aterro ou o solo mole se adensa com o peso. Causa trincas.</dd>
+    <dt>Compactação e Proctor</dt><dd>Apertar a terra em camadas finas com rolo. O ensaio Proctor diz qual é o máximo possível. "95% do Proctor" é a meta usual de obra.</dd>
+    <dt>Sondagem SPT</dt><dd>Furo no terreno com golpes de um peso padronizado para medir a resistência do solo a cada metro e achar o lençol d'água. Define o tipo de fundação.</dd>
+    <dt>Erosividade</dt><dd>Força com que a chuva de um lugar consegue arrancar solo. Depende de quanto e de quão forte chove.</dd>
+    <dt>UTM</dt><dd>Sistema de coordenadas em metros. "214.611 E / 9.773.081 N" quer dizer metros para leste e para norte a partir de uma origem da zona 23 Sul. Diferença de 100 no número é 100 m no chão.</dd>
+   </dl>
+  </section>
+  </div>
+</div></div></section>
+
+<!-- ============ LOTES ============ -->
+<section class="view" id="v-lotes" hidden><div class="doc"><div class="doc-in">
+  <h2>Os 160 lotes, um a um</h2>
+  <p class="lead">Medidas da planta, situação de venda e indicadores de terreno calculados sobre o modelo digital. Clique numa linha para ver o lote no mapa.</p>
+  <div class="filters">
+    <select id="f-status" aria-label="Filtrar situação"><option value="">Todas as situações</option><option value="disponivel">Disponíveis</option><option value="reservado">Reservados</option><option value="vendido">Vendidos</option></select>
+    <select id="f-risco" aria-label="Filtrar classe"><option value="">Todas as classes</option><option>Baixo</option><option>Moderado</option><option>Alto</option></select>
+    <select id="f-q" aria-label="Filtrar quadra"><option value="">Todas as quadras</option></select>
+    <span class="hint" id="f-count" style="margin:0"></span>
+  </div>
+  <div class="tbl-wrap" style="max-height:70vh"><table id="tbl"><thead></thead><tbody></tbody></table></div>
+</div></div></section>
+</div>
+<div class="tip" id="tip" hidden></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script>
+"use strict";
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const css=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const fmt=(v,d=1)=>Number(v).toLocaleString("pt-BR",{minimumFractionDigits:d,maximumFractionDigits:d});
+const STATUS={disponivel:"Disponível",reservado:"Reservado",vendido:"Vendido"};
+const stColor=s=>css(s==="disponivel"?"--st-disp":s==="reservado"?"--st-res":"--st-vend");
+const rkColor=r=>css(r==="Baixo"?"--r-low":r==="Moderado"?"--r-mod":"--r-high");
+const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+
+/* ---------- UTM zona 23S (WGS84/SIRGAS2000) ---------- */
+function utm(lon,lat){const a=6378137,f=1/298.257223563,e2=f*(2-f),ep=e2/(1-e2),k0=.9996,l0=-45*Math.PI/180;
+ const p=lat*Math.PI/180,l=lon*Math.PI/180,N=a/Math.sqrt(1-e2*Math.sin(p)**2),T=Math.tan(p)**2,C=ep*Math.cos(p)**2,A=Math.cos(p)*(l-l0);
+ const M=a*((1-e2/4-3*e2*e2/64-5*e2**3/256)*p-(3*e2/8+3*e2*e2/32+45*e2**3/1024)*Math.sin(2*p)+(15*e2*e2/256+45*e2**3/1024)*Math.sin(4*p)-(35*e2**3/3072)*Math.sin(6*p));
+ const x=k0*N*(A+(1-T+C)*A**3/6+(5-18*T+T*T+72*C-58*ep)*A**5/120)+5e5;
+ const y=k0*(M+N*Math.tan(p)*(A*A/2+(5-T+9*C+4*C*C)*A**4/24+(61-58*T+T*T+600*C-330*ep)*A**6/720))+1e7;return [x,y]}
+
+/* ---------- dados ---------- */
+let D, GJ, META, CURVAS, DREN, LOTS=[], BASEGJ;
+const ADJ=Object.assign({dx:0,dy:0,rot:0,flip:false},store.get("sf-adj-v2",{}));
+
+function lotRecs(p){const r=[];
+ if(p.f_baixada>=2) r.push("Fundo de vale: lote deve receber aterro compactado em camadas (grau ≥ 95% Proctor) e dreno de fundo antes de construir; sondar o solo mole/encharcado.");
+ else if(p.f_baixada===1) r.push("Posição de baixada: prever cota do piso acima da rua e caimento do quintal para a sarjeta.");
+ if(p.f_escoamento>=2) r.push("Atravessado por linha natural de enxurrada: a rede de drenagem da rua precisa captar essa água antes do lote.");
+ else if(p.f_escoamento===1) r.push("Recebe enxurrada de montante: guia, sarjeta e calha no muro de divisa voltado para o alto do terreno.");
+ if(p.f_declividade>=2) r.push(`Declividade de até ${fmt(p.decl_max)}%: projetar platô com pequeno corte/aterro e muro de arrimo baixo (desnível ≈ ${fmt(p.desnivel)} m no lote).`);
+ else if(p.f_declividade===1) r.push("Declividade moderada: nivelamento simples; proteger talude com grama.");
+ if(p.f_erosao>=2) r.push("Alta perda de solo enquanto estiver sem cobertura: plantar grama logo após o nivelamento.");
+ if(!r.length) r.push("Terreno favorável: plano, fora de caminhos de enxurrada. Seguir boas práticas de drenagem do lote.");
+ r.push("Antes de construir: sondagem SPT para definir a fundação.");return r}
+
+function lotCardHTML(p){
+ const fct=(lbl,v)=>`<div class="factor"><i style="background:${[css("--r-low"),css("--r-mod"),css("--r-high")][v]}"></i>${lbl}<br><b>${["baixo","médio","alto"][v]}</b></div>`;
+ const ll=`${p.lat.toFixed(6)}, ${p.lon.toFixed(6)}`;
+ return `<div class="card"><div class="lot-h"><b>Q${p.q} · Lote ${p.n}</b>
+  <span class="pill" style="color:${stColor(p.status)}">${STATUS[p.status]}${p.reservado_para?" · "+p.reservado_para:""}</span></div>
+  <div class="row"><span class="pill" style="color:${rkColor(p.risco)}">Atenção ${p.risco.toLowerCase()} · ${p.indice}/8 pts</span><span class="hint" style="margin:0">${p.w} × ${p.d} m · ${p.area} m²</span></div>
+  <div class="factors">${fct("Erosão",p.f_erosao)}${fct("Enxurrada",p.f_escoamento)}${fct("Inclinação",p.f_declividade)}${fct("Baixada",p.f_baixada)}</div>
+  <dl class="kv"><dt>Frente</dt><dd>${p.frente}</dd><dt>Cota média (terreno natural)</dt><dd>${fmt(p.z_med)} m</dd><dt>Desnível dentro do lote</dt><dd>${fmt(p.desnivel,2)} m</dd>
+  <dt>Declividade média / máx.</dt><dd>${fmt(p.decl_med)}% / ${fmt(p.decl_max)}%</dd><dt>Perda de solo exposto</dt><dd>${fmt(p.erosao_solo_exposto,0)} t/ha·ano</dd>
+  <dt>Área que drena para o lote</dt><dd>${fmt(p.area_contrib_max/1e4,2)} ha</dd><dt>Posição no relevo (TPI)</dt><dd>${p.tpi>0?"+":""}${fmt(p.tpi,1)} m</dd>
+  <dt>Escorregamento</dt><dd>baixo</dd><dt>Corte/aterro p/ platô</dt><dd>≈ ${fmt(p.corte_aterro_m3,0)} m³</dd></dl>
+  <ul class="recs">${lotRecs(p).map(x=>`<li>${x}</li>`).join("")}</ul>
+  <p class="coords">UTM 23S ${fmt(p.utm_e,0)} E · ${fmt(p.utm_n,0)} N<br>${ll} · <a href="https://www.google.com/maps?q=${p.lat},${p.lon}" target="_blank" rel="noopener">abrir no Google Maps</a></p></div>`}
+
+/* ajuste fino: transforma coordenadas lon/lat em torno do centro da gleba */
+let C0=null;
+function adjustGJ(){
+ const g=JSON.parse(JSON.stringify(BASEGJ));
+ const cl=Math.cos(C0[1]*Math.PI/180), kx=111320*cl, ky=110574;
+ const th=(ADJ.rot+(ADJ.flip?180:0))*Math.PI/180, c=Math.cos(th), s=Math.sin(th);
+ const tf=([lon,lat])=>{let x=(lon-C0[0])*kx,y=(lat-C0[1])*ky;const xr=x*c+y*s,yr=-x*s+y*c;return [C0[0]+(xr+ADJ.dx)/kx,C0[1]+(yr+ADJ.dy)/ky]};
+ g.features.forEach(f=>{f.geometry.coordinates=f.geometry.coordinates.map(r=>r.map(tf));
+   if(f.properties.id){const [lo,la]=tf([f.properties.lon,f.properties.lat]);f.properties.lon=lo;f.properties.lat=la;const u=utm(lo,la);f.properties.utm_e=u[0];f.properties.utm_n=u[1]}});
+ return g}
+
+/* ---------- MAPA ---------- */
+let map, baseLayers={}, ovLayers={}, s2Layers=[], lotLayer, labelLayer, curvasLayer, drenLayer, selected=null;
+function lotFill(p,mode){
+ if(mode==="status") return stColor(p.status);
+ if(mode==="risco") return rkColor(p.risco);
+ if(mode==="decl"){const v=p.decl_max;return v<5?css("--r-low"):v<10?css("--r-mod"):css("--r-high")}
+ if(mode==="erosao"){const v=p.erosao_solo_exposto;return v<150?css("--r-low"):v<400?css("--r-mod"):css("--r-high")}
+ if(mode==="cota"){const t=Math.max(0,Math.min(1,(p.z_med-38.5)/13));const a=[31,111,120],b=[231,217,160],c=[168,113,74];
+   const m=t<.5?a.map((v,i)=>v+(b[i]-v)*t*2):b.map((v,i)=>v+(c[i]-v)*(t-.5)*2);return `rgb(${m.map(Math.round)})`}
+}
+function legendHTML(){
+ const mode=$("#colorby").value, it=(c,t)=>`<div class="it"><span class="sw" style="background:${c}"></span>${t}</div>`; let h="";
+ if($("#l-lotes").checked){
+  if(mode==="status") h+=it(stColor("disponivel"),"Lote disponível")+it(stColor("reservado"),"Lote reservado")+it(stColor("vendido"),"Lote vendido");
+  if(mode==="risco") h+=it(css("--r-low"),"Atenção baixa (0–2 pts)")+it(css("--r-mod"),"Atenção moderada (3–4 pts)")+it(css("--r-high"),"Atenção alta (5–8 pts)");
+  if(mode==="decl") h+=it(css("--r-low"),"Declividade máx. < 5%")+it(css("--r-mod"),"5 a 10%")+it(css("--r-high"),"> 10%");
+  if(mode==="erosao") h+=it(css("--r-low"),"< 150 t/ha·ano")+it(css("--r-mod"),"150 a 400")+it(css("--r-high"),"> 400");
+  if(mode==="cota") h+=it("rgb(31,111,120)","38,5 m (mais baixo)")+it("rgb(231,217,160)","45 m")+it("rgb(168,113,74)","51,5 m (mais alto)");
+  h+=it("rgba(140,140,140,.75)","Ruas e avenida (12 m / 20 m)");
+ }
+ if($("#l-curvas").checked) h+=`<div class="it"><span class="sw" style="background:none;border-top:2px solid #fff3c4;height:0"></span>Curva de nível (mestra a cada 5 m)</div>`;
+ if($("#l-dren").checked) h+=`<div class="it"><span class="sw" style="background:none;border-top:3px solid #4fb3ff;height:0"></span>Caminho da água (espessura = área drenada)</div>`;
+ const ov=$$('input[name=ov]').find(x=>x.checked).value;
+ if(ov==="declividade") h+=["#339959:0–3% plano","#99c74d:3–8% suave ondulado","#facc40:8–13%","#f28026:13–20% ondulado","#cc2626:20–45% forte ondulado"].map(s=>it(s.split(":")[0],s.split(":")[1])).join("");
+ if(ov==="erosao") h+=["#459e66:< 50 t/ha·ano","#bfd159:50–150","#fab838:150–400","#e65926:400–800","#99141f:> 800"].map(s=>it(s.split(":")[0],s.split(":")[1])).join("");
+ if(ov==="umidade") h+=it("#f6efe0","Seco / bem drenado")+it("#9fd3c7","Intermediário")+it("#3c8dbc","Úmido")+it("#1d3d8f","Acúmulo de água");
+ $("#legend").innerHTML=h||'<p class="hint" style="margin:0">Nenhuma camada ativa.</p>'}
+
+function drawLots(){
+ const gj=adjustGJ(); LOTS=gj.features.filter(f=>f.properties.id).map(f=>f.properties);
+ if(lotLayer) map.removeLayer(lotLayer); if(labelLayer) map.removeLayer(labelLayer);
+ const mode=$("#colorby").value;
+ lotLayer=L.geoJSON(gj,{style:f=>{const p=f.properties;
+   if(p.kind==="via") return {color:"#9a9a9a",weight:0,fillColor:"#8c8c8c",fillOpacity:.55};
+   if(p.kind==="quadra") return {color:"#ffffff",weight:1.6,fill:false};
+   if(p.kind==="gleba") return {color:"#ffd166",weight:2,dashArray:"6 5",fill:false};
+   const sel=selected===p.id; return {color:sel?"#ffffff":"rgba(255,255,255,.85)",weight:sel?3:.8,fillColor:lotFill(p,mode),fillOpacity:sel?.85:.55}},
+  onEachFeature:(f,l)=>{if(f.properties.id){l.on("click",()=>selectLot(f.properties.id,false));
+    l.bindTooltip(`Q${f.properties.q} · Lote ${f.properties.n} — ${STATUS[f.properties.status]}`,{sticky:true})} else l.options.interactive=false}}).addTo(map);
+ labelLayer=L.layerGroup();
+ gj.features.forEach(f=>{const p=f.properties;
+  if(p.id) L.marker([p.lat,p.lon],{icon:L.divIcon({className:"lot-label",html:p.n,iconSize:[20,10]}),interactive:false}).addTo(labelLayer);
+  if(p.kind==="quadra"){const cs=f.geometry.coordinates[0];const lo=cs.slice(0,4).reduce((a,c)=>a+c[0],0)/4, la=cs.slice(0,4).reduce((a,c)=>a+c[1],0)/4;
+   L.marker([la,lo],{icon:L.divIcon({className:"q-label",html:"Q"+p.q,iconSize:[30,14]}),interactive:false}).addTo(labelLayer).getElement?.();}});
+ updateLabels(); legendHTML();
+ [curvasLayer,drenLayer].forEach(l=>l&&map.hasLayer(l)&&l.bringToFront());
+ if(window.T3 && T3.ready) T3.buildLots();
+}
+function updateLabels(){ if(!labelLayer) return; const z=map.getZoom();
+ if($("#l-lotes").checked && z>=17){labelLayer.addTo(map); labelLayer.eachLayer(m=>{const e=m.getElement();if(e&&e.classList.contains("lot-label")) e.style.display=z>=18?"":"none"})} else map.removeLayer(labelLayer)}
+
+function selectLot(id,fly){selected=id; const p=LOTS.find(l=>l.id===id); if(!p) return;
+ $("#lotcard").innerHTML="<h3>Lote selecionado</h3>"+lotCardHTML(p); $("#lotcard3").innerHTML="<h3>Lote selecionado</h3>"+lotCardHTML(p);
+ lotLayer.setStyle(lotLayer.options.style); if(fly) map.flyTo([p.lat,p.lon],19,{duration:.8});
+ if(window.T3&&T3.ready) T3.highlight(id)}
+
+function initMap(){
+ const b=META.bounds_ll; C0=[(b[0][1]+b[1][1])/2,(b[0][0]+b[1][0])/2];
+ const gleba=BASEGJ.features.find(f=>f.properties.kind==="gleba").geometry.coordinates[0];
+ C0=[gleba.slice(0,4).reduce((a,c)=>a+c[0],0)/4, gleba.slice(0,4).reduce((a,c)=>a+c[1],0)/4];
+ map=L.map("map",{zoomControl:true,maxZoom:20,minZoom:14,maxBounds:L.latLngBounds(b).pad(1.2),preferCanvas:false}).setView([C0[1],C0[0]],17);
+ const tl=(p,att)=>L.tileLayer(p,{maxNativeZoom:17,maxZoom:20,minZoom:13,attribution:att,errorTileUrl:"data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="});
+ baseLayers.esri=tl("https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}","Imagem © Esri / Vantor (WorldView-2, 2024)");
+ baseLayers.wb2020=tl("https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/52930/{z}/{y}/{x}","Esri Wayback · GeoEye 2020");
+ baseLayers.wb2017=tl("https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/2168/{z}/{y}/{x}","Esri Wayback · GeoEye 2017");
+ baseLayers.wb2011=tl("https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13770/{z}/{y}/{x}","Esri Wayback · QuickBird 2011");
+ map.createPane("basePane").style.zIndex=250; map.createPane("themePane").style.zIndex=350;
+ baseLayers.relevo=L.imageOverlay("assets/relevo.png",b,{pane:"basePane",attribution:"MDT: Copernicus GLO-30 (ESA) corrigido"});
+ const s2=META.s2; $("#s2slider").max=s2.length-1; $("#s2slider").value=s2.map(d=>d.nuvem<2).lastIndexOf(true);
+ s2Layers=s2.map(d=>L.imageOverlay(`assets/s2/${d.date}.jpg`,b,{pane:"basePane",attribution:"Copernicus Sentinel-2 (ESA) via Earth Search"}));
+ baseLayers.s2=L.layerGroup();
+ const backdrop=L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",{maxNativeZoom:17,maxZoom:20,minZoom:13,opacity:.35});
+ ["declividade","erosao","umidade","sombra"].forEach(k=>ovLayers[k]=L.imageOverlay(`assets/${k}.png`,b,{opacity:.7,pane:"themePane",interactive:false}));
+ baseLayers.esri.addTo(map);
+ L.control.scale({imperial:false}).addTo(map);
+ curvasLayer=L.geoJSON(CURVAS,{style:f=>({color:"#fff3c4",weight:f.properties.mestra?1.6:.6,opacity:f.properties.mestra?.95:.6}),interactive:false,
+   onEachFeature:(f,l)=>{}}).addTo(map);
+ drenLayer=L.geoJSON(DREN,{style:f=>({color:"#4fb3ff",weight:Math.min(.8+Math.log2(1+f.properties.ha)*1.2,5),opacity:.85,lineCap:"round"}),
+   onEachFeature:(f,l)=>l.bindTooltip(`Enxurrada de ${fmt(f.properties.ha,1)} ha a montante`,{sticky:true})}).addTo(map);
+ map.on("zoomend",updateLabels);
+ map.on("mousemove",e=>{const [x,y]=utm(e.latlng.lng,e.latlng.lat);$("#mapinfo").textContent=`${e.latlng.lat.toFixed(6)}, ${e.latlng.lng.toFixed(6)} · UTM 23S ${x.toFixed(0)} E ${y.toFixed(0)} N`});
+ function setBase(v){Object.values(baseLayers).forEach(l=>map.removeLayer(l)); map.removeLayer(backdrop);
+   if(v==="s2"){backdrop.addTo(map);baseLayers.s2.addTo(map);showS2(+$("#s2slider").value)} else baseLayers[v].addTo(map);
+   $("#s2box").hidden=v!=="s2";
+   const note={esri:"Imagem de 01/09/2024, anterior ao desmate. A área do loteamento ainda aparece como pasto.",wb2020:null,wb2017:null,wb2011:null,relevo:"Modelo digital do terreno natural (antes da terraplenagem).",s2:null}[v];
+   $("#mapnote").hidden=!note; if(note) $("#mapnote").textContent=note;
+   [curvasLayer,drenLayer,lotLayer,labelLayer].forEach(l=>l&&map.hasLayer(l)&&l.bringToFront&&l.bringToFront())}
+ function showS2(i){s2Layers.forEach(l=>baseLayers.s2.removeLayer(l)); baseLayers.s2.addLayer(s2Layers[i]); const d=s2[i];
+   $("#s2lbl").textContent=d.date.split("-").reverse().join("/");
+   const tag=d.date>="2026-08-01"?(d.date==="2026-08-04"?"Antes do desmate.":d.date==="2026-09-01"?"Gleba já desmatada, arruamento marcado.":"Obra: limpeza, abertura de ruas e aterro."):"Histórico: pasto.";
+   $("#s2hint").textContent=`${tag}${d.nuvem>2?` Nuvens em ${fmt(d.nuvem,0)}% do recorte.`:""} 1 pixel = 10 m.`;
+   s2Layers[i].bringToBack()}
+ $$('input[name=base]').forEach(r=>r.addEventListener("change",()=>setBase(r.value)));
+ $("#s2slider").addEventListener("input",e=>showS2(+e.target.value));
+ let timer=null; $("#s2play").addEventListener("click",()=>{if(timer){clearInterval(timer);timer=null;$("#s2play").textContent="▶ Animar";return}
+   $("#s2play").textContent="❚❚ Parar"; timer=setInterval(()=>{const s=$("#s2slider");s.value=(+s.value+1)%s2.length;showS2(+s.value)},900)});
+ $$('input[name=ov]').forEach(r=>r.addEventListener("change",()=>{Object.values(ovLayers).forEach(l=>map.removeLayer(l));
+   if(r.value!=="none"){ovLayers[r.value].setOpacity($("#opac").value/100).addTo(map);[curvasLayer,drenLayer,lotLayer].forEach(l=>map.hasLayer(l)&&l.bringToFront())} legendHTML()}));
+ $("#opac").addEventListener("input",e=>Object.values(ovLayers).forEach(l=>l.setOpacity(e.target.value/100)));
+ $("#l-lotes").addEventListener("change",e=>{e.target.checked?lotLayer.addTo(map):map.removeLayer(lotLayer);updateLabels();legendHTML()});
+ $("#l-curvas").addEventListener("change",e=>{e.target.checked?curvasLayer.addTo(map):map.removeLayer(curvasLayer);legendHTML()});
+ $("#l-dren").addEventListener("change",e=>{e.target.checked?drenLayer.addTo(map):map.removeLayer(drenLayer);legendHTML()});
+ $("#colorby").addEventListener("change",()=>{lotLayer.setStyle(lotLayer.options.style);legendHTML()});
+ // ajuste
+ const syncAdj=()=>{$("#adx").value=ADJ.dx;$("#ady").value=ADJ.dy;$("#arot").value=ADJ.rot;$("#aflip").checked=ADJ.flip;$("#vdx").textContent=ADJ.dx;$("#vdy").textContent=ADJ.dy;$("#vrot").textContent=ADJ.rot};
+ syncAdj(); let deb; const onAdj=()=>{ADJ.dx=+$("#adx").value;ADJ.dy=+$("#ady").value;ADJ.rot=+$("#arot").value;ADJ.flip=$("#aflip").checked;syncAdj();store.set("sf-adj-v2",ADJ);clearTimeout(deb);deb=setTimeout(drawLots,60)};
+ ["#adx","#ady","#arot"].forEach(s=>$(s).addEventListener("input",onAdj)); $("#aflip").addEventListener("change",onAdj);
+ $("#areset").addEventListener("click",()=>{Object.assign(ADJ,{dx:0,dy:0,rot:0,flip:false});syncAdj();store.set("sf-adj-v2",ADJ);drawLots()});
+ if(ADJ.dx||ADJ.dy||ADJ.rot||ADJ.flip) $("#adjust").open=true;
+ drawLots();
+}
+
+/* ---------- 3D ---------- */
+const T3={ready:false};
+async function init3D(){
+ if(T3.ready||T3.loading) return; T3.loading=true;
+ const el=$("#three"), M=await (await fetch("assets/3d/mdt.json")).json();
+ const H=new Float32Array(await (await fetch("assets/3d/mdt_5m.json")).json()); const n=M.n, S=M.size_m, cx=M.x0+S/2, cy=M.y1-S/2;
+ const renderer=new THREE.WebGLRenderer({antialias:true}); renderer.setPixelRatio(Math.min(devicePixelRatio,2)); el.appendChild(renderer.domElement);
+ const scene=new THREE.Scene(); scene.background=new THREE.Color(0x9fb6c4); scene.fog=new THREE.Fog(0x9fb6c4,1600,3200);
+ const cam=new THREE.PerspectiveCamera(45,1,1,8000); cam.position.set(-180,420,520);
+ const ctl=new THREE.OrbitControls(cam,renderer.domElement); ctl.target.set(-40,20,-20); ctl.maxPolarAngle=Math.PI*0.48; ctl.enableDamping=true;
+ scene.add(new THREE.HemisphereLight(0xffffff,0x5a4a3a,.75)); const sun=new THREE.DirectionalLight(0xffffff,.75); sun.position.set(-400,600,-300); scene.add(sun);
+ const geo=new THREE.PlaneGeometry(S,S,n-1,n-1); const pos=geo.attributes.position;
+ let exag=+$("#exag").value; const zmin=M.zmin;
+ const hAt=(e,nn)=>{const c=(e-M.x0)/M.res, r=(M.y1-nn)/M.res; const c0=Math.max(0,Math.min(n-2,Math.floor(c))), r0=Math.max(0,Math.min(n-2,Math.floor(r))); const fc=c-c0, fr=r-r0;
+   return H[r0*n+c0]*(1-fc)*(1-fr)+H[r0*n+c0+1]*fc*(1-fr)+H[(r0+1)*n+c0]*(1-fc)*fr+H[(r0+1)*n+c0+1]*fc*fr};
+ const Y=z=>(z-zmin)*exag;
+ function setHeights(){for(let i=0;i<n*n;i++) pos.setZ(i,Y(H[i])); pos.needsUpdate=true; geo.computeVertexNormals()}
+ const loader=new THREE.TextureLoader(), texCache={};
+ const getTex=k=>texCache[k]||(texCache[k]=loader.load(`assets/3d/tex_${k}.jpg`,t=>{t.anisotropy=renderer.capabilities.getMaxAnisotropy();}));
+ const mat=new THREE.MeshLambertMaterial({map:getTex("esri")});
+ setHeights(); geo.rotateX(-Math.PI/2);
+ // after rotation positions: x,y(height),z ; keep function to rebuild heights in rotated space
+ // no modo platô, o terreno dentro de cada lote é cortado até a cota do platô (o que fica acima sai como corte)
+ let lotZ=new Float32Array(n*n).fill(NaN), platoMode=false;
+ function rebuildHeights(){for(let i=0;i<n*n;i++){let h=H[i]; if(platoMode&&!isNaN(lotZ[i])) h=Math.min(h,lotZ[i]-0.15); pos.setY(i,Y(h))} pos.needsUpdate=true; geo.computeVertexNormals()}
+ const terrain=new THREE.Mesh(geo,mat); scene.add(terrain);
+ const W=(e,nn,z)=>new THREE.Vector3(e-cx,Y(z),-(nn-cy));
+ let lotGroup=new THREE.Group(); scene.add(lotGroup); let pickables=[];
+ function lotsUTM(){return adjustGJ().features.map(f=>({p:f.properties,ring:f.geometry.coordinates[0].map(([lo,la])=>utm(lo,la))}))}
+ function inQuad(x,y,q){let s=0;for(let k=0;k<4;k++){const a=q[k],b=q[(k+1)%4];const c=(b[0]-a[0])*(y-a[1])-(b[1]-a[1])*(x-a[0]);if(c!==0){if(s===0)s=Math.sign(c);else if(Math.sign(c)!==s)return false}}return true}
+ function computeLotZ(L){lotZ.fill(NaN); L.forEach(({p,ring})=>{if(!p.id) return; const q=ring.slice(0,4), xs=q.map(c=>c[0]), ys=q.map(c=>c[1]);
+   const c0=Math.max(0,Math.floor((Math.min(...xs)-M.x0)/M.res)), c1=Math.min(n-1,Math.ceil((Math.max(...xs)-M.x0)/M.res));
+   const r0=Math.max(0,Math.floor((M.y1-Math.max(...ys))/M.res)), r1=Math.min(n-1,Math.ceil((M.y1-Math.min(...ys))/M.res));
+   for(let r=r0;r<=r1;r++)for(let c=c0;c<=c1;c++){if(inQuad(M.x0+c*M.res,M.y1-r*M.res,q)) lotZ[r*n+c]=p.z_med}})}
+ T3.buildLots=function(){scene.remove(lotGroup); lotGroup=new THREE.Group(); pickables=[]; scene.add(lotGroup);
+  const mode=document.querySelector('input[name=lot3]:checked').value;
+  const L0=lotsUTM(); if((mode==="plato")!==platoMode||mode==="plato"){platoMode=mode==="plato"; if(platoMode) computeLotZ(L0); rebuildHeights()}
+  if(mode==="off") return;
+  const cmode=$("#color3").value;
+  lotsUTM().forEach(({p,ring})=>{
+   const corners=ring.slice(0,4);
+   if(p.kind==="via"||p.kind==="quadra"||p.kind==="gleba"){
+     const pts=[]; const seg=24; for(let k=0;k<4;k++){const a=ring[k],b=ring[k+1];for(let s=0;s<seg;s++){const t=s/seg,e=a[0]+(b[0]-a[0])*t,nn=a[1]+(b[1]-a[1])*t;pts.push(W(e,nn,hAt(e,nn)+.25/exag*3))}}
+     pts.push(pts[0]); const col=p.kind==="gleba"?0xffd166:p.kind==="quadra"?0xffffff:0x777777;
+     if(p.kind!=="via") lotGroup.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts),new THREE.LineBasicMaterial({color:col})));
+     if(p.kind==="via"){ // via drapeada
+       const g=new THREE.BufferGeometry(), v=[], idx=[], m=12; for(let i=0;i<=m;i++)for(let j=0;j<=m;j++){const u=i/m,w=j/m;
+         const e=corners[0][0]*(1-u)*(1-w)+corners[1][0]*u*(1-w)+corners[2][0]*u*w+corners[3][0]*(1-u)*w, nn=corners[0][1]*(1-u)*(1-w)+corners[1][1]*u*(1-w)+corners[2][1]*u*w+corners[3][1]*(1-u)*w;
+         const z=mode==="plato"?null:hAt(e,nn); const P=W(e,nn,(z??hAt(e,nn))+.15); v.push(P.x,P.y,P.z)}
+       for(let i=0;i<m;i++)for(let j=0;j<m;j++){const a=i*(m+1)+j;idx.push(a,a+m+1,a+1,a+1,a+m+1,a+m+2)}
+       g.setAttribute("position",new THREE.Float32BufferAttribute(v,3)); g.setIndex(idx); g.computeVertexNormals();
+       lotGroup.add(new THREE.Mesh(g,new THREE.MeshLambertMaterial({color:0x8d8d8d,transparent:true,opacity:.75,side:THREE.DoubleSide})))}
+     return}
+   const color=new THREE.Color(cmode==="status"?stColor(p.status):rkColor(p.risco));
+   let mesh;
+   if(mode==="plato"){
+     const zt=p.z_med, zb=Math.min(...corners.map(c=>hAt(c[0],c[1])))-0.6;
+     const top=corners.map(c=>W(c[0],c[1],zt)), bot=corners.map(c=>W(c[0],c[1],zb));
+     const v=[...top,...bot].flatMap(P=>[P.x,P.y,P.z]); const idx=[0,1,2,0,2,3, 4,6,5,4,7,6, 0,4,5,0,5,1, 1,5,6,1,6,2, 2,6,7,2,7,3, 3,7,4,3,4,0];
+     let g=new THREE.BufferGeometry(); g.setAttribute("position",new THREE.Float32BufferAttribute(v,3)); g.setIndex(idx); g=g.toNonIndexed(); g.computeVertexNormals();
+     mesh=new THREE.Mesh(g,new THREE.MeshLambertMaterial({color,side:THREE.DoubleSide}));
+   } else {
+     const g=new THREE.BufferGeometry(), v=[], idx=[], m=4; for(let i=0;i<=m;i++)for(let j=0;j<=m;j++){const u=i/m,w=j/m;
+       const e=corners[0][0]*(1-u)*(1-w)+corners[1][0]*u*(1-w)+corners[2][0]*u*w+corners[3][0]*(1-u)*w, nn=corners[0][1]*(1-u)*(1-w)+corners[1][1]*u*(1-w)+corners[2][1]*u*w+corners[3][1]*(1-u)*w;
+       const P=W(e,nn,hAt(e,nn)+.3); v.push(P.x,P.y,P.z)}
+     for(let i=0;i<m;i++)for(let j=0;j<m;j++){const a=i*(m+1)+j;idx.push(a,a+m+1,a+1,a+1,a+m+1,a+m+2)}
+     g.setAttribute("position",new THREE.Float32BufferAttribute(v,3)); g.setIndex(idx); g.computeVertexNormals();
+     mesh=new THREE.Mesh(g,new THREE.MeshLambertMaterial({color,transparent:true,opacity:.62,side:THREE.DoubleSide}));
+   }
+   mesh.userData={id:p.id,color}; lotGroup.add(mesh); pickables.push(mesh);
+   const edge=corners.concat([corners[0]]).map(c=>W(c[0],c[1],(mode==="plato"?p.z_med:hAt(c[0],c[1]))+.35));
+   lotGroup.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(edge),new THREE.LineBasicMaterial({color:0xffffff,transparent:true,opacity:.8})));
+  });
+  if(selected) T3.highlight(selected)};
+ T3.highlight=id=>pickables.forEach(m=>{const on=m.userData.id===id; m.material.emissive=new THREE.Color(on?0x664400:0x000000); m.material.opacity=on?.95:(m.material.transparent?.62:1)});
+ // chuva
+ let rain=null; const NP=4000;
+ function gradAt(e,nn){const d=3;return [(hAt(e+d,nn)-hAt(e-d,nn))/(2*d),(hAt(e,nn+d)-hAt(e,nn-d))/(2*d)]}
+ function startRain(){ if(rain){scene.remove(rain.pts);rain=null;$("#rain").textContent="Simular escoamento";return}
+  const g=new THREE.BufferGeometry(), P=new Float32Array(NP*3), st=[]; for(let i=0;i<NP;i++) st.push(spawn());
+  function spawn(){return {e:M.x0+60+Math.random()*(S-120), n:M.y1-60-Math.random()*(S-120), life:200+Math.random()*400}}
+  g.setAttribute("position",new THREE.BufferAttribute(P,3));
+  const pts=new THREE.Points(g,new THREE.PointsMaterial({color:0x1e90ff,size:7,sizeAttenuation:true,transparent:true,opacity:.9}));
+  scene.add(pts); rain={pts,st,P,g,spawn}; $("#rain").textContent="Parar simulação"}
+ function stepRain(){ if(!rain) return; const {st,P,g}=rain;
+  for(let i=0;i<NP;i++){const s=st[i]; const [gx,gy]=gradAt(s.e,s.n); const mag=Math.hypot(gx,gy);
+   const sp=Math.min(2.2, .15+mag*40); if(mag>1e-5){s.e-=gx/mag*sp; s.n-=gy/mag*sp} s.e+=(Math.random()-.5)*.25; s.n+=(Math.random()-.5)*.25; s.life--;
+   if(s.life<0||s.e<M.x0+5||s.e>M.x0+S-5||s.n>M.y1-5||s.n<M.y1-S+5) st[i]=rain.spawn();
+   const q=st[i]; const V=W(q.e,q.n,hAt(q.e,q.n)+.6); P[i*3]=V.x;P[i*3+1]=V.y;P[i*3+2]=V.z}
+  g.attributes.position.needsUpdate=true}
+ $("#rain").addEventListener("click",startRain);
+ // picking
+ const ray=new THREE.Raycaster(), mouse=new THREE.Vector2(); let down=null;
+ renderer.domElement.addEventListener("pointerdown",e=>down=[e.clientX,e.clientY]);
+ renderer.domElement.addEventListener("pointerup",e=>{ if(!down||Math.hypot(e.clientX-down[0],e.clientY-down[1])>5) return;
+  const r=renderer.domElement.getBoundingClientRect(); mouse.set((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1); ray.setFromCamera(mouse,cam);
+  const hit=ray.intersectObjects(pickables)[0]; if(hit) selectLot(hit.object.userData.id,false)});
+ function resize(){const w=el.clientWidth,h=el.clientHeight; renderer.setSize(w,h); cam.aspect=w/h; cam.updateProjectionMatrix()}
+ new ResizeObserver(resize).observe(el); resize();
+ $("#tex3").addEventListener("change",e=>{mat.map=getTex(e.target.value); mat.needsUpdate=true});
+ $("#exag").addEventListener("input",e=>{exag=+e.target.value; $("#vexag").textContent=exag; rebuildHeights(); T3.buildLots()});
+ $$('input[name=lot3]').forEach(r=>r.addEventListener("change",()=>T3.buildLots())); $("#color3").addEventListener("change",()=>T3.buildLots());
+ // rótulos das quadras como sprites
+ (function(){adjustGJ().features.filter(f=>f.properties.kind==="quadra").forEach(f=>{const cs=f.geometry.coordinates[0].slice(0,4).map(([lo,la])=>utm(lo,la));
+   const e=cs.reduce((a,c)=>a+c[0],0)/4, nn=cs.reduce((a,c)=>a+c[1],0)/4; const cv=document.createElement("canvas"); cv.width=128; cv.height=64; const x=cv.getContext("2d");
+   x.font="800 40px Archivo, Arial"; x.textAlign="center"; x.textBaseline="middle"; x.lineWidth=6; x.strokeStyle="rgba(0,0,0,.7)"; x.strokeText("Q"+f.properties.q,64,32); x.fillStyle="#fff"; x.fillText("Q"+f.properties.q,64,32);
+   const sp=new THREE.Sprite(new THREE.SpriteMaterial({map:new THREE.CanvasTexture(cv),depthTest:false})); sp.scale.set(36,18,1); sp.userData={e,nn}; sp.position.copy(W(e,nn,hAt(e,nn)+12)); scene.add(sp); (T3.sprites=T3.sprites||[]).push(sp)})})();
+ $("#exag").addEventListener("input",()=>(T3.sprites||[]).forEach(s=>s.position.copy(W(s.userData.e,s.userData.nn,hAt(s.userData.e,s.userData.nn)+12/1))));
+ T3.ready=true; T3.buildLots();
+ (function loop(){requestAnimationFrame(loop); if($("#v-modelo-3d").hidden) return; ctl.update(); stepRain(); renderer.render(scene,cam)})();
+}
+
+/* ---------- gráficos SVG ---------- */
+const tip=$("#tip");
+function showTip(e,html){tip.innerHTML=html;tip.hidden=false;const x=Math.min(e.clientX+14,innerWidth-250);tip.style.left=x+"px";tip.style.top=(e.clientY+14)+"px"}
+function hideTip(){tip.hidden=true}
+function barChart(el,{labels,values,unit,color,line,lineLabel,yMax,fmtL,trend}){
+ const W=760,H=240,ml=42,mr=10,mt=12,mb=26,iw=W-ml-mr,ih=H-mt-mb; const max=yMax||Math.max(...values,...(line||[0]))*1.1;
+ const nice=Math.pow(10,Math.floor(Math.log10(max)));const step=[1,2,2.5,5,10].map(k=>k*nice).find(s=>max/s<=5);
+ const y=v=>mt+ih-v/max*ih, bw=iw/values.length; let s=`<svg viewBox="0 0 ${W} ${H}" role="img">`;
+ for(let v=0;v<=max;v+=step) s+=`<line x1="${ml}" x2="${W-mr}" y1="${y(v)}" y2="${y(v)}" stroke="var(--grid)"/><text x="${ml-6}" y="${y(v)+3}" text-anchor="end">${fmt(v,0)}</text>`;
+ values.forEach((v,i)=>{const x=ml+i*bw+1,w=Math.max(bw-2,1),h=ih-(y(v)-mt);s+=`<path d="M${x},${mt+ih}V${y(v)+Math.min(3,h)}q0,-3 3,-3h${w-6}q3,0 3,3V${mt+ih}Z" fill="${color}" opacity=".9"/>`});
+ labels.forEach((l,i)=>{if(fmtL&&!fmtL(i))return;s+=`<text x="${ml+i*bw+bw/2}" y="${H-8}" text-anchor="middle">${l}</text>`});
+ if(line) {s+=`<polyline fill="none" stroke="var(--chart-2)" stroke-width="2" points="${line.map((v,i)=>v==null?"":`${ml+i*bw+bw/2},${y(v)}`).join(" ")}"/>`+line.map((v,i)=>v==null?"":`<circle cx="${ml+i*bw+bw/2}" cy="${y(v)}" r="4" fill="var(--chart-2)" stroke="var(--panel)" stroke-width="2"/>`).join("")}
+ if(trend){const n=values.length,xs=[...Array(n).keys()],mx=(n-1)/2,my=values.reduce((a,b)=>a+b)/n;const b=xs.reduce((a,x)=>a+(x-mx)*(values[x]-my),0)/xs.reduce((a,x)=>a+(x-mx)**2,0);
+   s+=`<line x1="${ml+bw/2}" x2="${ml+(n-.5)*bw}" y1="${y(my-b*mx)}" y2="${y(my+b*mx)}" stroke="var(--ink)" stroke-width="1.5" stroke-dasharray="5 4"/><text x="${W-mr}" y="${y(my+b*mx)-6}" text-anchor="end" style="fill:var(--ink)">tendência ${b>0?"+":""}${fmt(b*10,0)} ${unit}/década</text>`}
+ s+=`<rect x="${ml}" y="${mt}" width="${iw}" height="${ih}" fill="transparent" class="hit"/></svg>`; el.innerHTML=s;
+ const svg=el.querySelector("svg"); svg.addEventListener("mousemove",e=>{const r=svg.getBoundingClientRect();const px=(e.clientX-r.left)/r.width*W;const i=Math.floor((px-ml)/bw);
+   if(i<0||i>=values.length){hideTip();return} showTip(e,`<b>${labels[i]}</b><br>${fmt(values[i],0)} ${unit}${line&&line[i]!=null?`<br>${lineLabel}: ${fmt(line[i],0)} ${unit}`:""}`)}); svg.addEventListener("mouseleave",hideTip)}
+function lineChart(el,pts,{xl,yl}){
+ const W=760,H=230,ml=42,mr=12,mt=12,mb=28,iw=W-ml-mr,ih=H-mt-mb; const xs=pts.map(p=>p[0]),ys=pts.map(p=>p[1]);
+ const x0=0,x1=Math.max(...xs),y0=Math.floor(Math.min(...ys)-1),y1=Math.ceil(Math.max(...ys)+1);
+ const X=v=>ml+(v-x0)/(x1-x0)*iw,Y=v=>mt+ih-(v-y0)/(y1-y0)*ih; let s=`<svg viewBox="0 0 ${W} ${H}" role="img">`;
+ for(let v=y0;v<=y1;v+=Math.max(1,Math.round((y1-y0)/5))) s+=`<line x1="${ml}" x2="${W-mr}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--grid)"/><text x="${ml-6}" y="${Y(v)+3}" text-anchor="end">${v} m</text>`;
+ for(let v=0;v<=x1;v+=50) s+=`<text x="${X(v)}" y="${H-10}" text-anchor="middle">${v} m</text>`;
+ const d=pts.map((p,i)=>`${i?"L":"M"}${X(p[0])},${Y(p[1])}`).join("");
+ s+=`<path d="${d}L${X(x1)},${mt+ih}L${X(0)},${mt+ih}Z" fill="var(--chart-1)" opacity=".14"/><path d="${d}" fill="none" stroke="var(--chart-1)" stroke-width="2"/>`;
+ s+=`<line class="cx" y1="${mt}" y2="${mt+ih}" stroke="var(--ink)" stroke-width="1" opacity="0"/><circle class="cd" r="5" fill="var(--chart-1)" stroke="var(--panel)" stroke-width="2" opacity="0"/>`;
+ s+=`</svg>`; el.innerHTML=s;
+ const svg=el.querySelector("svg"),cx=svg.querySelector(".cx"),cd=svg.querySelector(".cd");
+ svg.addEventListener("mousemove",e=>{const r=svg.getBoundingClientRect();const px=(e.clientX-r.left)/r.width*W;let best=pts[0];pts.forEach(p=>{if(Math.abs(X(p[0])-px)<Math.abs(X(best[0])-px))best=p});
+   cx.setAttribute("x1",X(best[0]));cx.setAttribute("x2",X(best[0]));cx.setAttribute("opacity",.4);cd.setAttribute("cx",X(best[0]));cd.setAttribute("cy",Y(best[1]));cd.setAttribute("opacity",1);
+   showTip(e,`${fmt(best[0],0)} m do início<br><b>cota ${fmt(best[1],1)} m</b>`)});
+ svg.addEventListener("mouseleave",()=>{hideTip();cx.setAttribute("opacity",0);cd.setAttribute("opacity",0)})}
+
+/* ---------- LAUDO ---------- */
+function buildLaudo(){
+ const R=D.resumo, ch=D.chuva, s=D.solo;
+ const disp=LOTS.filter(l=>l.status==="disponivel").sort((a,b)=>a.indice-b.indice||a.decl_max-b.decl_max);
+ const areaHa=(190*272)/1e4, perda=R.erosao_gleba_solo_exposto*areaHa;
+ const v=(c,t,l,p)=>`<div class="verdict" style="--c:var(${c})"><span class="lvl">${l}</span><h4>${t}</h4><p>${p}</p></div>`;
+ const s2=META.s2;
+ $("#laudo").innerHTML=`
+ <h2>Laudo preliminar de terreno — Loteamento Santa Fé</h2>
+ <p class="hint">Termos técnicos e cores dos mapas estão explicados na aba <a href="#guia">Guia</a>.</p>
+ <p class="lead">Gleba de cerca de 5,2 ha ao sul da BR-010, no limite urbano de Mãe do Rio (PA), dividida em 10 quadras e 160 lotes. A análise cruza imagens de satélite de 2011 a novembro de 2026, dois modelos de elevação, a geologia do Serviço Geológico do Brasil, solos (SoilGrids) e 35 anos de chuva diária.</p>
+ <div class="kpis">
+  <div class="kpi"><b>${fmt(R.gleba_zmin,1)}–${fmt(R.gleba_zmax,1)} m</b><span>cotas do terreno natural na gleba; cai de sudoeste para nordeste</span></div>
+  <div class="kpi"><b>${fmt(R.decl_gleba_med,0)}%</b><span>declividade média (relevo suave ondulado); 95% da área abaixo de ${fmt(R.decl_gleba_p95,0)}%</span></div>
+  <div class="kpi"><b>${fmt(R.erosao_gleba_solo_exposto,0)} t/ha·ano</b><span>perda de solo estimada com o terreno exposto, contra ${fmt(R.erosao_gleba_pasto,1)} com pasto</span></div>
+  <div class="kpi"><b>${fmt(ch.media,0)} mm</b><span>chuva média anual (ERA5); ~90% da força erosiva cai de janeiro a maio</span></div>
+ </div>
+
+ <h3><span class="n">01</span>Conclusão</h3>
+ <div class="verdicts">
+  ${v("--r-low","Deslizamento","Baixo","Relevo suave, 13 m de desnível total e nenhuma encosta natural acima de 17%. Não há condição natural para escorregamento. A carta do SGB para o município vizinho (Irituia, 2022) também classifica a região como baixa.")}
+  ${v("--r-low","Queda ou afundamento natural","Baixo","Não há rochas solúveis (calcário) nem mineração subterrânea. O afundamento possível é o recalque de aterro mal compactado, tratado abaixo.")}
+  ${v("--r-mod","Recalque em áreas aterradas","Moderado","A metade nordeste, na entrada do bairro (quadras 1 a 4), está num anfiteatro de cabeceira de drenagem, a parte que precisa de mais aterro. Aterro lançado sem compactação em camadas, sobre solo úmido, recalca de forma desigual e trinca pisos e paredes.")}
+  ${v("--r-mod","Alagamento localizado","Moderado","Cerca de 5,5 ha drenam para a entrada do bairro, no nordeste (quadras 1, 3 e 4 e parte da 2), e saem pelo curso d'água em direção à BR-010 e às casas vizinhas. Sem rede de drenagem, a água empoça nos lotes mais baixos.")}
+  ${v("--r-high","Erosão durante a obra","Alto","Solo arenoargiloso do Grupo Barreiras, exposto, sob chuva de alta erosividade. Com as ruas abertas no sentido da descida, a primeira estação chuvosa (jan–mai/2027) tende a abrir sulcos e ravinas nas ruas e taludes se a drenagem não estiver pronta.")}
+ </div>
+ <div class="note"><b>Para quem vai comprar:</b> ${disp.filter(l=>l.risco==="Baixo").length} dos ${disp.length} lotes disponíveis têm atenção baixa. Quase todos ficam na parte alta, no fundo do loteamento (quadras 8, 9 e 10). Os mais favoráveis são ${disp.filter(l=>l.risco==="Baixo").slice(0,8).map(l=>`<b>Q${l.q}-${l.n}</b>`).join(", ")}. Os disponíveis da quadra 4 (lotes ${disp.filter(l=>l.q===4).map(l=>l.n).sort((x,y)=>x-y).join(", ").replace(/, (\d+)$/," e $1")}) ficam na baixada da entrada, no caminho da enxurrada, e exigem mais cuidado com aterro e drenagem.</div>
+
+ <h3><span class="n">02</span>O que as imagens de satélite mostram</h3>
+ <p>A imagem de alta resolução mais recente disponível em bases abertas (Esri/Vantor, WorldView-2, 0,5 m) é de <b>01/09/2024</b>. Nela a gleba ainda é pasto com árvores esparsas, o mesmo que aparece no Google Maps. Para ver a obra, foram usadas as imagens do <b>Sentinel-2</b> (Agência Espacial Europeia), que passa sobre a área a cada 2–3 dias com 10 m de resolução. A última cena sem nuvens é de <b>05/11/2026</b>. Há passagens em 20, 22 e 25/11, mas com nuvens sobre parte da gleba.</p>
+ <ul>
+  <li><b>04/08/2026</b>: a gleba ainda é pasto.</li>
+  <li><b>01/09/2026</b>: a área inteira foi limpa e o eixo da avenida principal já aparece marcado.</li>
+  <li><b>26/09 a 05/11/2026</b>: abertura das ruas, lançamento de material claro (aterro) ao longo da avenida e uma frente de terraplenagem avançando para o sudoeste, em direção ao fundo do loteamento.</li>
+ </ul>
+ <div class="figs">
+  <figure><img src="assets/s2/2026-08-04.jpg" alt="Sentinel-2 de 4 de agosto de 2026, pasto antes do desmate"><figcaption>Sentinel-2 · 04/08/2026 · antes</figcaption></figure>
+  <figure><img src="assets/s2/2026-09-01.jpg" alt="Sentinel-2 de 1 de setembro de 2026, gleba recém-desmatada"><figcaption>Sentinel-2 · 01/09/2026 · gleba limpa</figcaption></figure>
+  <figure><img src="assets/s2/2026-11-05.jpg" alt="Sentinel-2 de 5 de novembro de 2026, obra de arruamento e aterro"><figcaption>Sentinel-2 · 05/11/2026 · última cena limpa</figcaption></figure>
+ </div>
+
+ <h3><span class="n">03</span>Histórico do terreno (2011–2026)</h3>
+ <p>Nas imagens de 2011 (QuickBird), 2017 e 2020 (GeoEye), 2024 (WorldView-2) e na série anual do Sentinel-2 de 2017 a 2025, a gleba aparece como <b>pasto contínuo</b>. Não há sinal de construção anterior, lixão, cava ou cicatriz de erosão dentro dela. Em volta, as mudanças são:</p>
+ <ul>
+  <li><b>A leste</b>, encostada na gleba, existe uma área de solo exposto com pilhas de material, provavelmente uma cava de empréstimo ou pátio de terraplenagem. Ela cresce entre 2020 e 2023. O modelo de elevação é anterior a isso, então a borda dessa escavação deve ser conferida em campo: lotes vizinhos a um talude de corte podem sofrer desbarrancamento.</li>
+  <li><b>A oeste e a leste</b> há dois lagos represados (açudes), já presentes em 2011, nos vales que contornam a gleba. A gleba fica num divisor entre eles, uns 300 m distante de cada lago.</li>
+  <li>Os pastos ao sul tiveram queimadas e limpezas em 2018 e 2021, sem mudança de relevo.</li>
+ </ul>
+
+ <h3><span class="n">04</span>Geologia e solo</h3>
+ <p>Pelo mapa geológico do SGB (1:1.000.000), a área está sobre o <b>Grupo Barreiras</b> (Neógeno): camadas horizontais de arenitos com matriz de caulim, conglomerados, argilitos e horizontes de crosta laterítica (canga). Logo abaixo, e aflorando nos vales da região, estão as rochas do <b>Grupo Itapecuru / Formação Ipixuna</b> (Cretáceo–Paleógeno), arenitos friáveis e argilitos cauliníticos. São sedimentos sem rocha dura próxima da superfície, de boa capacidade de suporte quando secos e compactados, e bastante <b>erodíveis quando expostos e sob enxurrada concentrada</b>. É o mesmo contexto das voçorocas descritas na bacia do Guamá, a que Mãe do Rio pertence.</p>
+ <p>O solo estimado pelo SoilGrids para o ponto tem <b>${fmt(s.clay["0-5cm"],0)}–${fmt(s.clay["100-200cm"],0)}% de argila</b>, ${fmt(s.sand["5-15cm"],0)}% de areia e ~20% de silte (franco-argiloarenoso), pH ${fmt(s.phh2o["0-5cm"],1)} e densidade subindo de ${fmt(s.bdod["0-5cm"],2)} para ${fmt(s.bdod["100-200cm"],2)} g/cm³ em profundidade. Classes mais prováveis: <b>Latossolo</b> (${D.wrb[0][1]}%), <b>Argissolo</b> (${D.wrb[1][1]}%) e <b>Plintossolo</b> (${D.wrb[2][1]}%). Na prática: Latossolo amarelo no alto, bem drenado. Nas partes baixas do nordeste pode haver plintita e lençol freático raso na época de chuva, o que pede sondagem antes de aterrar e de definir fundações e fossas.</p>
+ <p>Erodibilidade (fator K, método EPIC): <b>${fmt(R.K,4)}</b> na camada superficial e <b>${fmt(R.K_subsolo,4)}</b> t·h/MJ·mm no subsolo exposto pela terraplenagem, com menos matéria orgânica.</p>
+
+ <h3><span class="n">05</span>Relevo e caminhos da água</h3>
+ <p>Os dois modelos de elevação independentes (Copernicus GLO-30 e SRTM/NASADEM) concordam: o canto <b>sudoeste</b> está a ~51 m e o <b>nordeste</b> a ~39 m. O fundo do loteamento (quadras 7 a 10) fica no alto de uma colina. A entrada (quadras 1 a 4) desce para um <b>anfiteatro de cabeceira de drenagem</b>, onde nasce o curso d'água que passa pela entrada do bairro. Ele escoa para o norte, cruza a faixa de casas e chega à BR-010. É por ali que toda a enxurrada da gleba vai sair.</p>
+ <div class="chart"><h4>Perfil do terreno natural</h4><p class="sub"><select id="perfil-sel" aria-label="Escolher perfil"></select> <span id="perfil-meta"></span></p><div id="perfil"></div></div>
+ <p>A avenida principal sobe ${fmt(D.perfis_meta["Avenida Principal (entrada → fundo)"].desnivel_m,1)} m da entrada até o fundo, em 272 m (rampa média de ${fmt(Math.abs(D.perfis_meta["Avenida Principal (entrada → fundo)"].rampa_media_pct),1)}%). Entre as ruas transversais, as mais inclinadas são ${Object.entries(D.perfis_meta).filter(([k])=>k.startsWith("Rua")).sort((a,b)=>Math.abs(b[1].rampa_media_pct)-Math.abs(a[1].rampa_media_pct)).slice(0,2).map(([k,m])=>`a ${k.split(" (")[0]} (${fmt(Math.abs(m.rampa_media_pct),1)}%)`).join(" e ")}. São rampas boas para escoar água e fáceis de pavimentar, mas que <b>transformam a rua de terra num canal</b> quando chove forte.</p>
+
+ <h3><span class="n">06</span>Chuva: quanto, quando e tendência</h3>
+ <div class="chart"><h4>Chuva média por mês</h4><p class="sub">Barras: média 1991–2025 (mm). Linha: 2026 até novembro.</p><div id="ch-mes"></div>
+   <div class="legend" style="flex-direction:row;gap:16px;margin-top:6px"><div class="it"><span class="sw" style="background:var(--chart-1)"></span>Média 1991–2025</div><div class="it"><span class="sw" style="background:var(--chart-2);height:3px"></span>2026</div></div></div>
+ <div class="chart"><h4>Chuva total por ano</h4><p class="sub">ERA5 (mm). A reanálise subestima a chuva local; a normal do INMET para o nordeste paraense fica entre 2.300 e 2.500 mm.</p><div id="ch-ano"></div></div>
+ <div class="chart"><h4>Maior chuva em um dia, por ano</h4><p class="sub">Recorde da série: ${fmt(ch.recorde.valor,0)} mm em ${ch.recorde.data.split("-").reverse().join("/")}.</p><div id="ch-max"></div></div>
+ <p>A estação chuvosa vai de <b>janeiro a maio</b>, com pico em março e abril, perto de 370 mm por mês. A série mostra <b>tendência de aumento</b> do total anual (${ch.tend_anual_mm_decada>0?"+":""}${fmt(ch.tend_anual_mm_decada,0)} mm por década) e da maior chuva diária (${ch.tend_maxdiaria_mm_decada>0?"+":""}${fmt(ch.tend_maxdiaria_mm_decada,0)} mm por década). A erosividade calculada (fórmula de Lombardi Neto) é de <b>${fmt(R.R_era5,0)}</b> MJ·mm/ha·h·ano com a chuva do ERA5 e de cerca de <b>${fmt(R.R_ajustado,0)}</b> corrigida para a normal local, o que é muito alto para padrões brasileiros.</p>
+
+ <h3><span class="n">07</span>O que deve mudar no terreno (previsão)</h3>
+ <ul>
+  <li><b>Próxima estação chuvosa (dez/2026–mai/2027).</b> Com a gleba toda exposta, a perda de solo estimada é de ${fmt(perda,0)} t por ano, algo como ${fmt(perda/1.4,0)} m³ de sedimento. Cerca de 90% disso aconteceria entre janeiro e maio. Esse material desce para o nordeste: assoreia as sarjetas, entra nos lotes baixos e chega à faixa de casas da BR-010. Os pontos mais sensíveis são a avenida, as ruas 1 e 2, a saída nordeste e a divisa leste com a área escavada.</li>
+  <li><b>Sulcos e ravinas.</b> Em ruas de terra com 3–5% de rampa, a enxurrada concentrada abre sulcos de dezenas de centímetros já nas primeiras chuvas fortes. Sem dissipação na saída, a ponta da drenagem pode evoluir para ravina, que é o início de uma voçoroca. É o processo típico do Barreiras.</li>
+  <li><b>Depois de urbanizado.</b> Telhados e pavimento reduzem a erosão, mas aumentam a água que escorre. A vazão de pico na saída nordeste passa de ~0,8 m³/s (pasto) para ~1,6 m³/s (bairro ocupado), em ordem de grandeza (método racional, 5,5 ha, chuva intensa de 150 mm/h). A galeria e o lançamento final precisam ser dimensionados para isso, ou o problema muda de lugar para os vizinhos de baixo.</li>
+  <li><b>Aterros.</b> Aterro sem controle sobre o fundo úmido do anfiteatro recalca 5–15 cm nos primeiros anos, de forma desigual. Construções feitas logo após o aterro, sem fundação adequada, tendem a trincar.</li>
+ </ul>
+
+ <h3><span class="n">08</span>Recomendações</h3>
+ <ol>
+  <li><b>Drenagem antes das chuvas:</b> guias e sarjetas, bocas de lobo nos cruzamentos da avenida, galeria até a saída nordeste e dissipador de energia (escada hidráulica, enrocamento) no ponto de lançamento. Enquanto isso não fica pronto, abrir valetas provisórias e caixas de sedimentação.</li>
+  <li><b>Cobrir o solo:</b> plantar grama (ou fazer hidrossemeadura) nos lotes já nivelados e nos taludes, e deixar faixas de vegetação na divisa leste.</li>
+  <li><b>Aterro controlado</b> nas quadras 1 a 4, na entrada: limpar a matéria orgânica, fazer dreno de fundo ou colchão drenante no talvegue, compactar em camadas de 20 cm com controle de grau de compactação (≥ 95% do Proctor Normal).</li>
+  <li><b>Sondagens SPT</b> (NBR 6484), no mínimo uma a cada duas quadras e uma no ponto mais baixo, com nível d'água e ensaio de colapsividade do solo.</li>
+  <li><b>Conferir em campo a borda da escavação a leste</b> (altura e inclinação do talude) e manter afastamento ou proteção para os lotes das quadras 1, 3, 5, 7 e 9, que ficam do lado dela.</li>
+  <li><b>Levantamento planialtimétrico</b> (topografia ou drone com RTK) da situação atual. Com ele, este estudo pode ser refeito com precisão de centímetros em vez de metros.</li>
+ </ol>
+
+ <h3><span class="n">09</span>Como foi feito e limites</h3>
+ <ul>
+  <li><b>Posição dos lotes:</b> a planta foi desenhada em escala real (lotes 10×20 m e 10×25 m, quadras de 85×40 m, ruas de 12 m e avenida de 20 m pelas proporções da planta) e encaixada na área desmatada e no eixo da avenida visíveis no Sentinel-2, com azimute de 20°/200°. A orientação foi confirmada por você: quadras 1 e 2 e o acesso ficam na entrada, no nordeste, junto ao curso d'água. O erro de posição é de <b>10 a 15 m</b>. Ajuste com um ponto de GPS em campo no painel "Ajuste fino" do mapa.</li>
+  <li><b>Relevo:</b> Copernicus GLO-30 (radar TanDEM-X, 2011–2015) a 30 m, com a copa das árvores rebaixada pelo mapa ESA WorldCover e conferido com o SRTM/NASADEM. Representa o <b>terreno natural antes da obra</b>. Cortes e aterros recentes não aparecem. O erro vertical típico é de 1 a 3 m.</li>
+  <li><b>Erosão:</b> RUSLE com R da chuva ERA5 (1991–2025), K do SoilGrids (250 m), LS do modelo de elevação, C = 1 (solo exposto) ou 0,02 (pasto). Os valores servem para comparar áreas, não para medir uma perda exata.</li>
+  <li><b>Classe de atenção por lote:</b> soma de quatro fatores (erosão, enxurrada vinda de montante, declividade máxima e posição de baixada), cada um de 0 a 2. Total de 0–2 é baixo, 3–4 moderado e 5–8 alto.</li>
+  <li>Este é um <b>estudo preliminar por sensoriamento remoto</b>. Ele não substitui laudo geotécnico com sondagem e ART de engenheiro ou geólogo.</li>
+  <li>Imagens comerciais mais novas (Planet, Maxar) exigem conta paga. As bases abertas mais recentes de alta resolução para o local são de 2024.</li>
+ </ul>
+
+ <h3><span class="n">10</span>Fontes</h3>
+ <ul class="src">
+  <li>Copernicus Sentinel-2 L2A (ESA), ${s2.length} cenas de 2017 a 20/11/2026, via Earth Search (Element 84/AWS)</li>
+  <li>Esri World Imagery e World Imagery Wayback: Vantor WorldView-2 (2024), GeoEye-1 (2017, 2020), QuickBird-2 (2011)</li>
+  <li>Copernicus DEM GLO-30 (ESA/Airbus); SRTM/NASADEM via AWS Terrain Tiles; ESA WorldCover 2021</li>
+  <li>Serviço Geológico do Brasil (SGB-CPRM): litoestratigrafia 1:1.000.000 e cartas de suscetibilidade (GeoSGB)</li>
+  <li>ISRIC SoilGrids 2.0; ECMWF ERA5 via Open-Meteo (chuva diária 1991–2026)</li>
+  <li>Planta de disponibilidade do Loteamento Santa Fé de 28/11/2026</li>
+  <li>Estudos sobre voçorocas na bacia do Guamá: <a href="https://bdm.ufpa.br/bitstreams/6d03fd86-f6e1-453b-83ca-dc57a87c400c/download" target="_blank" rel="noopener">UFPA (2020)</a> e <a href="https://periodicos.ufam.edu.br/index.php/revista-geonorte/article/download/8933/7698" target="_blank" rel="noopener">Revista Geonorte (2021)</a></li>
+ </ul>`;
+ const mes=["jan","fev","mar","abr","mai","jun","jul","ago","set","out","nov","dez"];
+ barChart($("#ch-mes"),{labels:mes,values:ch.clim,unit:"mm",color:"var(--chart-1)",line:ch.ano_2026.concat([null]),lineLabel:"2026"});
+ barChart($("#ch-ano"),{labels:ch.anos,values:ch.anual,unit:"mm",color:"var(--chart-1)",fmtL:i=>i%5===4,trend:true});
+ barChart($("#ch-max"),{labels:ch.anos,values:ch.max_diaria,unit:"mm",color:"var(--chart-1)",fmtL:i=>i%5===4,trend:true});
+ const sel=$("#perfil-sel"); Object.keys(D.perfis).forEach(k=>sel.add(new Option(k,k)));
+ const drawP=()=>{const k=sel.value,m=D.perfis_meta[k];$("#perfil-meta").textContent=`${k.startsWith("Avenida")?"da entrada até o fundo":"do lado "+(k.match(/\(([^()]+) → ([^()]+)\)$/)||[0,"",""])[1]+" para o "+(k.match(/\(([^()]+) → ([^()]+)\)$/)||[0,"",""])[2]} · desnível ${fmt(m.desnivel_m,1)} m · rampa média ${fmt(Math.abs(m.rampa_media_pct),1)}%`;
+   lineChart($("#perfil"),D.perfis[k],{xl:""})};
+ sel.addEventListener("change",drawP); drawP();
+}
+
+/* ---------- TABELA ---------- */
+let sortK="indice", sortD=-1;
+function buildTable(){
+ const cols=[["Lote","id"],["Quadra","q",1],["Medidas","d"],["Área m²","area",1],["Situação","status"],["Cota média","z_med",1],["Desnível","desnivel",1],["Decl. máx %","decl_max",1],["Erosão t/ha·ano","erosao_solo_exposto",1],["Drena ha","area_contrib_max",1],["Atenção","indice",1]];
+ $("#tbl thead").innerHTML="<tr>"+cols.map(c=>`<th class="${c[2]?"num":""}" data-k="${c[1]}">${c[0]}${sortK===c[1]?(sortD>0?" ▲":" ▼"):""}</th>`).join("")+"</tr>";
+ const fs=$("#f-status").value, fr=$("#f-risco").value, fq=$("#f-q").value;
+ let rows=LOTS.filter(l=>(!fs||l.status===fs)&&(!fr||l.risco===fr)&&(!fq||l.q==fq));
+ rows.sort((a,b)=>{const x=a[sortK],y=b[sortK];return (x>y?1:x<y?-1:(a.q-b.q)||(a.n-b.n))*sortD});
+ $("#f-count").textContent=`${rows.length} lotes`;
+ $("#tbl tbody").innerHTML=rows.map(l=>`<tr data-id="${l.id}"><td><b>Q${l.q}-${l.n}</b></td><td class="num">${l.q}</td><td>${l.w}×${l.d} m</td><td class="num">${l.area}</td>
+  <td><span class="dot" style="background:${stColor(l.status)}"></span> ${STATUS[l.status]}${l.reservado_para?" ("+l.reservado_para+")":""}</td><td class="num">${fmt(l.z_med)} m</td><td class="num">${fmt(l.desnivel,2)} m</td>
+  <td class="num">${fmt(l.decl_max)}</td><td class="num">${fmt(l.erosao_solo_exposto,0)}</td><td class="num">${fmt(l.area_contrib_max/1e4,2)}</td>
+  <td><span class="pill" style="color:${rkColor(l.risco)}">${l.risco} · ${l.indice}</span></td></tr>`).join("");
+ $$("#tbl th").forEach(th=>th.onclick=()=>{const k=th.dataset.k;sortD=sortK===k?-sortD:1;sortK=k;buildTable()});
+ $$("#tbl tbody tr").forEach(tr=>tr.onclick=()=>{location.hash="mapa";setTimeout(()=>selectLot(tr.dataset.id,true),50)});
+}
+
+/* ---------- rotas ---------- */
+function route(){const v=(location.hash||"#mapa").slice(1); const ok=["mapa","modelo-3d","laudo","guia","lotes"].includes(v)?v:"mapa";
+ ["mapa","modelo-3d","laudo","guia","lotes"].forEach(k=>$("#v-"+k).hidden=k!==ok); $$(".tabs a").forEach(a=>a.dataset.v===ok?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
+ if(ok==="mapa"&&map) setTimeout(()=>map.invalidateSize(),30); if(ok==="modelo-3d") init3D().catch(e=>{$("#hud3").textContent="Não foi possível abrir o 3D neste aparelho: "+e.message})}
+addEventListener("hashchange",route);
+document.addEventListener("click",e=>{const a=e.target.closest("a[data-go]");if(!a)return;e.preventDefault();if(location.hash!=="#guia"){location.hash="guia"}setTimeout(()=>document.getElementById(a.dataset.go)?.scrollIntoView({behavior:"smooth",block:"start"}),30)});
+
+(async function(){
+ const j=u=>fetch(u).then(r=>{if(!r.ok) throw new Error(u);return r.json()});
+ [D,BASEGJ,META,CURVAS,DREN]=await Promise.all([j("assets/dados.json"),j("assets/loteamento.geojson"),j("assets/meta.json"),j("assets/curvas.geojson"),j("assets/drenagem.geojson")]);
+ initMap(); buildLaudo();
+ for(let q=1;q<=10;q++) $("#f-q").add(new Option("Quadra "+q,q));
+ ["#f-status","#f-risco","#f-q"].forEach(s=>$(s).addEventListener("change",buildTable)); buildTable();
+ const c=D.resumo.contagem; $("#c-disp").textContent=c.disponivel; $("#c-res").textContent=c.reservado; $("#c-vend").textContent=c.vendido;
+ route();
+})().catch(e=>{document.body.insertAdjacentHTML("afterbegin",`<p style="padding:16px;color:#c00">Erro ao carregar os dados: ${e.message}</p>`)});
+</script>
+
+</body>
+</html>
