@@ -1,6 +1,6 @@
-# Loteamento Santa Fé — análise de terreno
+# Loteamento em Análise
 
-Site estático com o mapa dos 160 lotes do Loteamento Santa Fé (Mãe do Rio, PA), imagens de satélite (Esri, Sentinel-2),
+Site estático com o mapa dos 163 lotes de um loteamento em Mãe do Rio (PA), imagens de satélite (Esri, Sentinel-2),
 modelo 3D do relevo, caminhos da água, erosão e laudo preliminar.
 
 Publicado no Vercel a partir deste repositório. Não há build: o Vercel serve `index.html` e a pasta `assets/`.

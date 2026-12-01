@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Mapa dos 160 lotes do Loteamento Santa Fé (Mãe do Rio, PA): imagens de satélite 2011–2026, relevo 3D, caminhos da água e laudo preliminar de terreno.">
-<meta property="og:title" content="Loteamento Santa Fé — análise de terreno">
+<meta name="description" content="Loteamento em Análise: mapa dos lotes de um loteamento em Mãe do Rio (PA) com imagens de satélite 2011–2026, relevo 3D, caminhos da água e laudo preliminar de terreno.">
+<meta property="og:title" content="Loteamento em Análise — satélite, relevo 3D e laudo de terreno">
 <meta property="og:description" content="Mapa dos lotes, satélite, relevo 3D e laudo de erosão e drenagem. Mãe do Rio, PA.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta name="theme-color" content="#1a201d">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23b8502a'/%3E%3Cpath d='M5 24 L12 13 L17 19 L21 14 L27 24 Z' fill='%23fff'/%3E%3C/svg%3E">
 <style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}*,*::before,*::after{box-sizing:border-box}body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style>
-<title>Loteamento Santa Fé</title>
+<title>Loteamento em Análise</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
@@ -821,7 +821,7 @@ tbody tr{cursor:pointer} tbody tr:hover{background:var(--panel-2)}
 <body>
 <div class="app">
 <header class="top">
-  <div class="brand"><h1>Loteamento Santa Fé</h1><span>Mãe do Rio · PA — análise de terreno e geotecnia · 28/11/2026</span></div>
+  <div class="brand"><h1>Loteamento em Análise</h1><span>Mãe do Rio · PA — análise de terreno e geotecnia · 28/11/2026</span></div>
   <div class="chips" aria-label="Situação de vendas">
     <span class="chip"><span class="dot" style="background:var(--st-disp)"></span><b id="c-disp">36</b> disponíveis</span>
     <span class="chip"><span class="dot" style="background:var(--st-res)"></span><b id="c-res">6</b> reservados</span>
@@ -1180,7 +1180,7 @@ function legendHTML(){
   if(mode==="exposto") h+=it(css("--r-low"),"< 25% do lote sem vegetação")+it(css("--r-mod"),"25 a 60%")+it(css("--r-high"),"> 60% (terra exposta)");
   if(mode==="erosao") h+=it(css("--r-low"),"< 150 t/ha·ano")+it(css("--r-mod"),"150 a 400")+it(css("--r-high"),"> 400");
   if(mode==="cota") h+=it("rgb(31,111,120)","38,5 m (mais baixo)")+it("rgb(231,217,160)","45 m")+it("rgb(168,113,74)","51,5 m (mais alto)");
-  h+=it("rgba(140,140,140,.75)","Ruas (10 m) e Avenida Santa Fé (12 m)");
+  h+=it("rgba(140,140,140,.75)","Ruas (10 m) e Avenida Principal (12 m)");
  }
  if($("#l-planta")&&$("#l-planta").checked) h+=`<div class="it"><span class="sw" style="background:none;border:1.5px solid #fff"></span>Planta oficial REV4 (linhas brancas, cotas e nomes)</div>`;
  if($("#l-curvas").checked) h+=`<div class="it"><span class="sw" style="background:none;border-top:2px solid #fff3c4;height:0"></span>Curva de nível (mestra a cada 5 m)</div>`;
@@ -1430,7 +1430,7 @@ function buildLaudo(){
  const v=(c,t,l,p)=>`<div class="verdict" style="--c:var(${c})"><span class="lvl">${l}</span><h4>${t}</h4><p>${p}</p></div>`;
  const s2=META.s2;
  $("#laudo").innerHTML=`
- <h2>Laudo preliminar de terreno — Loteamento Santa Fé</h2>
+ <h2>Laudo preliminar de terreno do loteamento</h2>
  <p class="hint">Termos técnicos e cores dos mapas estão explicados na aba <a href="#guia">Guia</a>.</p>
  <p class="lead">Gleba de cerca de 5,2 ha ao sul da PA-252, no limite urbano de Mãe do Rio (PA), dividida em 10 quadras com 160 lotes, mais 3 lotes na rua de acesso (Rua 0). O traçado vem da planta oficial do loteamento (REV4). A análise cruza imagens de satélite de 2011 a novembro de 2026, dois modelos de elevação, a geologia do Serviço Geológico do Brasil, solos (SoilGrids) e 35 anos de chuva diária.</p>
  <div class="kpis">
@@ -1454,7 +1454,7 @@ function buildLaudo(){
  <p>O projeto do loteamento em CAD trouxe as medidas reais e alguns detalhes que não estavam na planta de vendas:</p>
  <ul>
   <li><b>Medidas:</b> lotes 1 a 4 de cada quadra com 10,00 × 25,05 m (250 m²); os demais com ~10,17 × 20,00 m (~203 m²). Alguns lotes de esquina são irregulares, como os das pontas oeste das quadras 4, 6 e 8.</li>
-  <li><b>Ruas de ${fmt(R.cad.largura_rua,0)} m e Avenida Santa Fé de ${fmt(R.cad.largura_avenida,0)} m.</b> As quadras do lado oeste ficam deslocadas em relação às do lado leste, então as ruas transversais não continuam em linha reta de um lado para o outro.</li>
+  <li><b>Ruas de ${fmt(R.cad.largura_rua,0)} m e Avenida Principal de ${fmt(R.cad.largura_avenida,0)} m.</b> As quadras do lado oeste ficam deslocadas em relação às do lado leste, então as ruas transversais não continuam em linha reta de um lado para o outro.</li>
   <li><b>Rua 0 (acesso):</b> liga a Rua 1 à <b>PA-252</b> em 127 m, passando entre as casas. Ao longo dela há <b>3 lotes</b> (~224 a 300 m²) que não aparecem na planta de vendas.</li>
   <li><b>Levantamento topográfico:</b> a planta tem pontos com cota na PA-252 (bordo e eixo da pista, entre 37 e 39 m), num poste, num muro (37,80 m) e nas cercas da divisa. São poucos e quase todos na entrada. Eles confirmam a ordem de grandeza do modelo de elevação usado, mas não substituem um levantamento do terreno inteiro.</li>
  </ul>
@@ -1489,7 +1489,7 @@ function buildLaudo(){
  <h3><span class="n">06</span>Relevo e caminhos da água</h3>
  <p>Os dois modelos de elevação independentes (Copernicus GLO-30 e SRTM/NASADEM) concordam: o canto <b>sudoeste</b> está a ~51 m e o <b>nordeste</b> a ~39 m. O fundo do loteamento (quadras 8, 9 e 10) e a quadra 2 ficam na parte alta. A entrada e o lado leste do miolo (quadras 1, 3, 4, 5 e 6) descem para um <b>anfiteatro de cabeceira de drenagem</b>, onde nasce o curso d'água que passa pela entrada do bairro. Ele escoa para o norte, cruza a faixa de casas e chega à PA-252. É por ali que toda a enxurrada da gleba vai sair.</p>
  <div class="chart"><h4>Perfil do terreno natural</h4><p class="sub"><select id="perfil-sel" aria-label="Escolher perfil"></select> <span id="perfil-meta"></span></p><div id="perfil"></div></div>
- <p>A Avenida Santa Fé sobe ${fmt(D.perfis_meta["Avenida Santa Fé (entrada → fundo)"].desnivel_m,1)} m da entrada até o fundo, em 272 m (rampa média de ${fmt(Math.abs(D.perfis_meta["Avenida Santa Fé (entrada → fundo)"].rampa_media_pct),1)}%). Entre as ruas transversais, as mais inclinadas são ${Object.entries(D.perfis_meta).filter(([k])=>k.startsWith("Rua")).sort((a,b)=>Math.abs(b[1].rampa_media_pct)-Math.abs(a[1].rampa_media_pct)).slice(0,2).map(([k,m])=>`a ${k.split(" (")[0]} (${fmt(Math.abs(m.rampa_media_pct),1)}%)`).join(" e ")}. São rampas boas para escoar água e fáceis de pavimentar, mas que <b>transformam a rua de terra num canal</b> quando chove forte.</p>
+ <p>A Avenida Principal sobe ${fmt(D.perfis_meta["Avenida Principal (entrada → fundo)"].desnivel_m,1)} m da entrada até o fundo, em 272 m (rampa média de ${fmt(Math.abs(D.perfis_meta["Avenida Principal (entrada → fundo)"].rampa_media_pct),1)}%). Entre as ruas transversais, as mais inclinadas são ${Object.entries(D.perfis_meta).filter(([k])=>k.startsWith("Rua")).sort((a,b)=>Math.abs(b[1].rampa_media_pct)-Math.abs(a[1].rampa_media_pct)).slice(0,2).map(([k,m])=>`a ${k.split(" (")[0]} (${fmt(Math.abs(m.rampa_media_pct),1)}%)`).join(" e ")}. São rampas boas para escoar água e fáceis de pavimentar, mas que <b>transformam a rua de terra num canal</b> quando chove forte.</p>
 
  <h3><span class="n">07</span>Chuva: quanto, quando e tendência</h3>
  <div class="chart"><h4>Chuva média por mês</h4><p class="sub">Barras: média 1991–2025 (mm). Linha: 2026 até novembro.</p><div id="ch-mes"></div>
@@ -1519,7 +1519,7 @@ function buildLaudo(){
 
  <h3><span class="n">10</span>Como foi feito e limites</h3>
  <ul>
-  <li><b>Posição dos lotes:</b> os 163 lotes, as quadras e as ruas vêm da <b>planta oficial do loteamento (arquivo CAD REV4)</b>, com as medidas do projeto: lotes de 10,00 × 25,05 m (lotes 1 a 4, de frente para a avenida) e de ~10,17 × 20,00 m, ruas de 10 m, Avenida Santa Fé de 12 m e Rua 0 de acesso com 127 m até a PA-252. A planta não traz coordenadas, então foi encaixada no mapa pela área desmatada vista no Sentinel-2 (ajuste automático de posição e giro). A conferência independente é a PA-252 desenhada na planta, que cai exatamente sobre a rodovia da imagem de satélite. O erro de posição estimado é de <b>3 a 5 m</b>. Pontos de GPS em campo ainda ajudam: use o painel "Ajuste fino" do mapa.</li>
+  <li><b>Posição dos lotes:</b> os 163 lotes, as quadras e as ruas vêm da <b>planta oficial do loteamento (arquivo CAD REV4)</b>, com as medidas do projeto: lotes de 10,00 × 25,05 m (lotes 1 a 4, de frente para a avenida) e de ~10,17 × 20,00 m, ruas de 10 m, Avenida Principal de 12 m e Rua 0 de acesso com 127 m até a PA-252. A planta não traz coordenadas, então foi encaixada no mapa pela área desmatada vista no Sentinel-2 (ajuste automático de posição e giro). A conferência independente é a PA-252 desenhada na planta, que cai exatamente sobre a rodovia da imagem de satélite. O erro de posição estimado é de <b>3 a 5 m</b>. Pontos de GPS em campo ainda ajudam: use o painel "Ajuste fino" do mapa.</li>
   <li><b>Relevo:</b> Copernicus GLO-30 (radar TanDEM-X, 2011–2015) a 30 m, com a copa das árvores rebaixada pelo mapa ESA WorldCover e conferido com o SRTM/NASADEM. Representa o <b>terreno natural antes da obra</b>. Cortes e aterros recentes não aparecem. O erro vertical típico é de 1 a 3 m.</li>
   <li><b>O que o satélite atualiza e o que não atualiza:</b> o Sentinel-2 é uma foto vista de cima e não mede altura. Ele atualiza a <b>cobertura do solo</b> (onde há terra exposta ou vegetação), usada na camada "Erosão hoje" e no "solo exposto" de cada lote. O relevo, os caminhos da água, a declividade, a umidade e a classe de atenção vêm do modelo de elevação do <b>terreno natural</b>, de antes da obra. Para atualizar esses mapas com os cortes e aterros feitos agora é preciso um levantamento novo da altura: voo de drone com RTK, topografia planialtimétrica ou o projeto de terraplenagem aprovado do loteamento.</li>
   <li><b>Erosão:</b> RUSLE com R da chuva ERA5 (1991–2025), K do SoilGrids (250 m), LS do modelo de elevação, C = 1 (solo exposto) ou 0,02 (pasto). Os valores servem para comparar áreas, não para medir uma perda exata.</li>
@@ -1535,7 +1535,7 @@ function buildLaudo(){
   <li>Copernicus DEM GLO-30 (ESA/Airbus); SRTM/NASADEM via AWS Terrain Tiles; ESA WorldCover 2021</li>
   <li>Serviço Geológico do Brasil (SGB-CPRM): litoestratigrafia 1:1.000.000 e cartas de suscetibilidade (GeoSGB)</li>
   <li>ISRIC SoilGrids 2.0; ECMWF ERA5 via Open-Meteo (chuva diária 1991–2026)</li>
-  <li>Planta de disponibilidade do Loteamento Santa Fé de 28/11/2026</li>
+  <li>Planta de disponibilidade de vendas do loteamento, de 28/11/2026</li>
   <li>Estudos sobre voçorocas na bacia do Guamá: <a href="https://bdm.ufpa.br/bitstreams/6d03fd86-f6e1-453b-83ca-dc57a87c400c/download" target="_blank" rel="noopener">UFPA (2020)</a> e <a href="https://periodicos.ufam.edu.br/index.php/revista-geonorte/article/download/8933/7698" target="_blank" rel="noopener">Revista Geonorte (2021)</a></li>
  </ul>`;
  const mes=["jan","fev","mar","abr","mai","jun","jul","ago","set","out","nov","dez"];
